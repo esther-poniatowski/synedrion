@@ -11,14 +11,14 @@ status: raw
 tags: [conference/poster]
 ---
 
-# {{date}} — Poster — {{presenter}} — {{title}}
+# {{date}} — poster — {{presenter}} — {{title}}
 
-## Before Speaking
+## Before speaking
 
 - Why this poster:
 - Ask first:
 
-## After Leaving
+## After leaving
 
 - Problem:
 - Main result:

@@ -13,12 +13,12 @@ tags: [conference/session]
 
 # {{date}} — {{speaker}} — {{title}}
 
-## One-Line Triage
+## One-line triage
 
 - Tier: central | adjacent | skip
 - Why:
 
-## Live Capture
+## Live capture
 
 - `>>`
 - `??`
@@ -26,7 +26,7 @@ tags: [conference/session]
 - `->`
 - `~`
 
-## Before Leaving
+## Before leaving
 
 - Best question:
 - One decision:
