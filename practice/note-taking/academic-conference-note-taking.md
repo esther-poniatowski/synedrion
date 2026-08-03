@@ -1,10 +1,10 @@
 ---
-aliases: [conference note-taking, conference workflow, academic conference workflow]
+index: "[Note-taking](practice/note-taking/_index.md)"
 tags: [method, obsidian, conference, workflow]
-index: "[Methods](research/methods/_index.md)"
+aliases: [conference note-taking, conference workflow, academic conference workflow]
 ---
 
-# Academic Conference Note-Taking in Obsidian
+# Academic conference note-taking in Obsidian
 
 > [!QUESTION]
 > How can a conference become a research input pipeline rather than a pile of disconnected notes?
@@ -28,7 +28,7 @@ Each conference note should support one or more outcomes:
 > [!WARNING] Applicability
 > This workflow assumes an Obsidian vault with modular research notes, project notes, literature summaries, and contact or meeting notes. It also assumes that the conference schedule is available before the event.
 
-## Failure Mode
+## Failure mode
 
 Two defects usually make conference notes inert.
 
@@ -38,7 +38,7 @@ Second, event types carry different value. Tutorials, keynotes, posters, panels,
 
 The workflow therefore starts before the conference. It creates question anchors, target people, and decision slots before capture begins.
 
-## Governing Principles
+## Governing principles
 
 ### Scarcity
 
@@ -54,7 +54,7 @@ Capture should therefore prioritize:
 
 Avoid transcribing material that already exists in slides, preprints, proceedings, or recorded talks.
 
-### Pre-Commitment
+### Pre-commitment
 
 Filtering requires a filter. Before the conference, seed five to eight question notes that define what the conference should answer.
 
@@ -98,7 +98,7 @@ Valid decisions include:
 - add a project risk;
 - archive the event as low value.
 
-## Information Flow Pipeline
+## Information flow pipeline
 
 Conference activity should move through a fixed pipeline.
 
@@ -115,7 +115,7 @@ Conference activity should move through a fixed pipeline.
 > [!TIP] Operating rule
 > Capture belongs inside the event note. Stable knowledge belongs in the canonical note that owns the concept, method, study, person, or project.
 
-## Capture and Knowledge Layers
+## Capture and knowledge layers
 
 Separate disposable capture from durable knowledge.
 
@@ -142,11 +142,11 @@ questions:
 status: raw | swept | processed | archived
 ```
 
-## Four-Layer Capture Model
+## Four-layer capture model
 
 Each event note should contain four layers. The layers may remain short, but their separation prevents raw notes from masquerading as knowledge.
 
-### Layer 1: Capture
+### Layer 1: capture
 
 The capture layer records only the material that would be costly to reconstruct later.
 
@@ -187,7 +187,7 @@ When speed matters, use a fixed inline taxonomy:
 > [!TIP] Live capture rule
 > Dense formalism should be photographed or linked when possible. Live attention should be spent on assumptions, objections, connections, and leads.
 
-### Layer 2: Interpretation
+### Layer 2: interpretation
 
 The interpretation layer answers what the event contributed.
 
@@ -204,7 +204,7 @@ Template:
 - Confidence:
 ```
 
-### Layer 3: Connections
+### Layer 3: connections
 
 The connections layer links the event to existing work.
 
@@ -221,7 +221,7 @@ Template:
 - Conflict with existing assumptions:
 ```
 
-### Layer 4: Actions
+### Layer 4: actions
 
 The actions layer converts attention into commitments.
 
@@ -238,7 +238,7 @@ Template:
 - [ ] Test in model or analysis:
 ```
 
-## Event-Specific Templates
+## Event-specific templates
 
 The templates below can be copied into event notes. Each template keeps the four-layer model but adapts the prompts to the event type.
 
@@ -298,7 +298,7 @@ tags: [conference/keynote]
 ### Tutorial
 
 ```markdown
-# {{date}} — Tutorial — {{topic}}
+# {{date}} — tutorial — {{topic}}
 
 type: tutorial
 instructors:
@@ -339,7 +339,7 @@ tags: [conference/tutorial]
 - [ ] Schedule practice block:
 ```
 
-### Contributed Talk
+### Contributed talk
 
 ```markdown
 # {{date}} — {{speaker}} — {{title}}
@@ -386,7 +386,7 @@ tags: [conference/talk]
 ### Poster
 
 ```markdown
-# {{date}} — Poster — {{presenter}} — {{title}}
+# {{date}} — poster — {{presenter}} — {{title}}
 
 type: poster
 presenter:
@@ -428,10 +428,10 @@ tags: [conference/poster]
 - [ ] Create research opportunity:
 ```
 
-### Debate or Panel
+### Debate or panel
 
 ```markdown
-# {{date}} — Debate — {{topic}}
+# {{date}} — debate — {{topic}}
 
 type: debate
 participants:
@@ -468,10 +468,10 @@ tags: [conference/debate]
 - [ ] Add open question:
 ```
 
-### Networking Conversation
+### Networking conversation
 
 ```markdown
-# {{date}} — Conversation — {{person}}
+# {{date}} — conversation — {{person}}
 
 type: networking
 person:
@@ -511,7 +511,7 @@ tags: [conference/person]
 - [ ] Add to people graph:
 ```
 
-## Networking Conversion
+## Networking conversion
 
 Networking succeeds when a conversation terminates in a shared object. The shared object can be a question, dataset, implementation, preprint, benchmark, seminar invitation, or proposed test.
 
@@ -528,7 +528,7 @@ Prepare six short prompts before the conference:
 
 Follow-up messages should be sent within 24 to 72 hours. Each message should mention a specific technical detail from the conversation and propose one concrete next step.
 
-## Atomic Note Strategy
+## Atomic note strategy
 
 Event notes are temporary containers. Atomic notes hold the reusable knowledge extracted from events.
 
@@ -555,7 +555,7 @@ Recommended atomic note types:
 > [!TIP] Extraction rule
 > An event note may link to many atomic notes. Each atomic note should define only one durable object.
 
-## Scientific Evaluation Criteria
+## Scientific evaluation criteria
 
 Each event should be evaluated along criteria that guide later action.
 
@@ -585,22 +585,22 @@ Template:
 | Contact value |  |  |
 ```
 
-## Research Opportunities Note
+## Research opportunities note
 
 Maintain one conference-level opportunity note. This note prevents promising ideas from staying buried inside event notes.
 
 Template:
 
 ```markdown
-# {{conference}} — Research Opportunities
+# {{conference}} — research opportunities
 
-## Opportunity Inbox
+## Opportunity inbox
 
 | Opportunity | Source event | Project | Required evidence | Next action | Priority |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
 
-## Developed Opportunities
+## Developed opportunities
 
 ### {{opportunity title}}
 
@@ -621,7 +621,7 @@ Evaluation rule:
 - Keep speculative ideas in the conference opportunity note until their evidence improves.
 - Archive opportunities whose required evidence contradicts the premise.
 
-## People Graph
+## People graph
 
 The people graph should encode scientific relevance, not social completeness.
 
@@ -650,7 +650,7 @@ tags: [person]
 
 - 
 
-## Research Interests
+## Research interests
 
 - 
 
@@ -661,7 +661,7 @@ tags: [person]
 - Related literature:
 - Related people:
 
-## Interaction Log
+## Interaction log
 
 | Date | Context | Content | Follow-up |
 | --- | --- | --- | --- |
@@ -682,7 +682,7 @@ Relationship labels:
 | `literature-source` | The person pointed to relevant studies |
 | `introduction-path` | The person can connect to another contact |
 
-## Daily Synthesis Workflow
+## Daily synthesis workflow
 
 Daily synthesis should take 20 to 60 minutes. It protects attention during the conference and prevents post-conference backlog.
 
@@ -701,34 +701,34 @@ Checklist:
 Daily synthesis template:
 
 ```markdown
-# {{date}} — Daily Conference Synthesis
+# {{date}} — daily conference synthesis
 
-## Field Map Update
-
-- 
-
-## Strongest Scientific Inputs
+## Field map update
 
 - 
 
-## Project Links
+## Strongest scientific inputs
 
 - 
 
-## People and Follow-up
+## Project links
 
 - 
 
-## Tomorrow's Priorities
+## People and follow-up
 
 - 
 
-## Open Questions
+## Tomorrow's priorities
+
+- 
+
+## Open questions
 
 - 
 ```
 
-## End-of-Conference Deliverables
+## End-of-conference deliverables
 
 The conference is complete only after the following deliverables exist.
 
@@ -753,7 +753,7 @@ End-of-conference checklist:
 - [ ] Add selected studies to the reading queue.
 - [ ] Write a final synthesis note.
 
-## Temporal Cadence
+## Temporal cadence
 
 | Time | Required work |
 | --- | --- |
@@ -764,11 +764,11 @@ End-of-conference checklist:
 
 Tool setup should be frozen before the conference starts. Plugin tinkering during the event competes with attention.
 
-## Post-Conference Integration Process
+## Post-conference integration process
 
 Integration should occur in three passes.
 
-### Pass 1: Stabilize
+### Pass 1: stabilize
 
 Timing: first two days after the conference.
 
@@ -778,7 +778,7 @@ Timing: first two days after the conference.
 - Send urgent follow-ups.
 - Mark low-value notes for archive.
 
-### Pass 2: Extract
+### Pass 2: extract
 
 Timing: first two weeks after the conference.
 
@@ -787,7 +787,7 @@ Timing: first two weeks after the conference.
 - Move references into the literature queue.
 - Transfer concrete project implications into project notes.
 
-### Pass 3: Commit
+### Pass 3: commit
 
 Timing: within one month.
 
@@ -800,7 +800,7 @@ Timing: within one month.
 > [!WARNING] Backlog limit
 > A conference creates value only when the integration process closes. If the backlog remains open after one month, archive weak notes and preserve only the final synthesis, action register, people graph, and selected atomic notes.
 
-## Recommended Obsidian Folder Structure
+## Recommended Obsidian folder structure
 
 Use a conference folder when the event creates many notes.
 
@@ -841,12 +841,12 @@ For the Geonexus vault, extracted notes should move into the existing canonical 
 | Project implications | `projects/<project>/` |
 | Manuscript material | `manuscripts/<manuscript>/` |
 
-## Dashboard Queries
+## Dashboard queries
 
 If Dataview is available, a conference dashboard can expose unprocessed material.
 
 ````markdown
-## Raw Sessions
+## Raw sessions
 
 ```dataview
 TABLE day, kind, speaker, relevance
@@ -855,7 +855,7 @@ WHERE status = "raw"
 SORT day ASC, relevance DESC
 ```
 
-## Open Leads
+## Open leads
 
 ```dataview
 TASK
@@ -864,7 +864,7 @@ WHERE !completed
 ```
 ````
 
-## Conference Index Template
+## Conference index template
 
 ```markdown
 # {{conference name}}
@@ -878,7 +878,7 @@ tags: [conference]
 
 - 
 
-## Priority Questions
+## Priority questions
 
 - 
 
@@ -888,11 +888,11 @@ tags: [conference]
 | --- | --- | --- | --- |
 |  |  |  |  |
 
-## Daily Syntheses
+## Daily syntheses
 
 - 
 
-## Event Notes
+## Event notes
 
 - 
 
@@ -900,15 +900,15 @@ tags: [conference]
 
 - 
 
-## Research Opportunities
+## Research opportunities
 
 - 
 
-## Action Register
+## Action register
 
 - [ ] 
 
-## Final Synthesis
+## Final synthesis
 
 - Field map update:
 - Project consequences:
@@ -916,12 +916,12 @@ tags: [conference]
 - Material to archive:
 ```
 
-## Minimal During-Event Workflow
+## Minimal during-event workflow
 
 When time is scarce, capture only five fields.
 
 ```markdown
-## Minimal Capture
+## Minimal capture
 
 - Claim:
 - Evidence:
@@ -932,7 +932,7 @@ When time is scarce, capture only five fields.
 
 The minimal note is valid only if it receives same-day interpretation. Otherwise, it remains raw memory rather than usable research material.
 
-## Operational Templates
+## Operational templates
 
 The vault contains four lean templates for use during the event:
 
@@ -943,7 +943,7 @@ The vault contains four lean templates for use during the event:
 | [_templates/conference/networking-lead.md](../../utils/templates/conference/networking-lead.md) | follow-up objects created by conversations |
 | [_templates/conference/evening-sweep.md](../../utils/templates/conference/evening-sweep.md) | daily processing during the conference |
 
-## Success Criteria and Anti-Patterns
+## Success criteria and anti-patterns
 
 Define success criteria before the conference. Examples:
 
