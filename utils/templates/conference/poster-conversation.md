@@ -1,14 +1,15 @@
 ---
-type: poster
+aliases:
 event:
 day:
+kind: poster
 presenter:
 affiliation:
 poster-number:
 contact:
 relevance: 0-3
 status: raw
-tags: [conference/poster]
+tags:
 ---
 
 # {{date}} — poster — {{presenter}} — {{title}}

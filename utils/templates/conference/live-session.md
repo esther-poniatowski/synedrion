@@ -1,14 +1,14 @@
 ---
-type: session
+aliases:
 event:
 day:
-kind: keynote | tutorial | talk | panel
+kind: keynote | tutorial | talk | panel | networking
 speaker:
 affiliation:
 relevance: 0-3
 questions:
 status: raw
-tags: [conference/session]
+tags:
 ---
 
 # {{date}} — {{speaker}} — {{title}}
