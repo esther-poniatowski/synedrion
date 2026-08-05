@@ -1,17 +1,19 @@
 ---
+role: session
+status: inbox
+index:
 aliases:
+tags:
 event:
 day:
-kind: keynote | tutorial | talk | panel | networking
-speaker:
+kind:
+presenter:
+relevance:
 affiliation:
-relevance: 0-3
 questions:
-status: raw
-tags:
 ---
 
-# {{date}} — {{speaker}} — {{title}}
+# {{date}} — {{presenter}} — {{title}}
 
 ## One-line triage
 

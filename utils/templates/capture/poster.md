@@ -1,15 +1,17 @@
 ---
+role: session
+status: inbox
+index:
 aliases:
+tags:
 event:
 day:
 kind: poster
 presenter:
+relevance:
 affiliation:
 poster-number:
 contact:
-relevance: 0-3
-status: raw
-tags:
 ---
 
 # {{date}} — poster — {{presenter}} — {{title}}
