@@ -1,15 +1,14 @@
 ---
-index: "[Note-taking](../../_index.md)"
-tags:
-  - method
-  - obsidian
-  - conference
-  - workflow
+role: procedure
+status: deprecated
+index: "[Note-taking](docs/practice/note-taking/_index.md)"
 aliases:
   - conference note-taking
   - conference workflow
   - academic conference workflow
+tags: []
 ---
+
  
 # Capture model
 
@@ -670,15 +669,14 @@ conferences/
     research-opportunities.md
     field-map-synthesis.md
     dashboard.md
+    2026-07-01_keynote_speaker-title.md
+    2026-07-01_talk_speaker-title.md
+    2026-07-01_poster_presenter-title.md
     daily/
       2026-07-01.md
       2026-07-02.md
     questions/
       q-research-question.md
-    events/
-      2026-07-01_keynote_speaker-title.md
-      2026-07-01_talk_speaker-title.md
-      2026-07-01_poster_presenter-title.md
     people/
       person-name.md
     references/
@@ -702,24 +700,7 @@ For the Geonexus vault, extracted notes should move into the existing canonical 
 
 If Dataview is available, a conference dashboard can expose unprocessed material.
 
-````markdown
-## Raw sessions
-
-```dataview
-TABLE day, kind, speaker, relevance
-FROM "conferences/{{conference}}/events"
-WHERE status = "raw"
-SORT day ASC, relevance DESC
-```
-
-## Open leads
-
-```dataview
-TASK
-FROM "conferences/{{conference}}"
-WHERE !completed
-```
-````
+The queries are maintained in [the conferences index](../../../conferences/_index.md), which is the dashboard itself. Restating them here would leave a second copy to drift; the index shows the current form, which selects sessions still carrying the `inbox` stage and lists their open tasks.
 
 ## Conference index template
 
@@ -799,7 +780,7 @@ The vault contains several lean templates for use during the event:
 
 | Template                                                                       | Use                                                |
 | ------------------------------------------------------------------------------ | -------------------------------------------------- |
-| [Live-session](../../utils/templates/conference/live-session.md)               | keynotes, tutorials, contributed talks, and panels |
-| [Poster-conversation](../../utils/templates/conference/poster-conversation.md) | poster interactions                                |
-| [Networking-lead](../../utils/templates/conference/networking-lead.md)         | follow-up objects created by conversations         |
-| [Evening-sweep](../../utils/templates/conference/evening-sweep.md)             | daily processing during the conference             |
+| [Session capture](../../../utils/templates/capture/session.md)     | keynotes, tutorials, contributed talks, and panels |
+| [Poster conversation](../../../utils/templates/capture/poster.md)  | poster interactions                                |
+| [Networking lead](../../../utils/templates/capture/networking.md)  | follow-up objects created by conversations         |
+| [Daily sweep](../../../utils/templates/capture/daily-sweep.md)     | daily processing during the conference             |

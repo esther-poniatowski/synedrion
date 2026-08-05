@@ -1,7 +1,11 @@
 ---
-index: "[Practice](practice/_index.md)"
-aliases: [note-taking, Note-taking]
-tags: [index]
+role: index
+status: deprecated
+index: "[Practice](docs/practice/_index.md)"
+aliases:
+  - note-taking
+  - Note-taking
+tags: []
 ---
 
 # Note-taking
