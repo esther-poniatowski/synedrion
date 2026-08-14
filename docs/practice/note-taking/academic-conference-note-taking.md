@@ -20,20 +20,26 @@ tags: []
 > [!NOTE] Applicability
 > This workflow assumes an Obsidian vault with modular research notes, project notes, literature summaries, and contact or meeting notes.
 
-## Failure mode
+## Governing principles
+
+### Failure mode and anti-patterns
 
 Two defects usually make conference notes inert:
 
-- Raw notes often lack an intended consumer. A note without a project, question, person, or decision has no reliable re-entry point after the conference.
-- Event types (tutorials, keynotes, posters, panels, conversations) are not differentiated, although they should carry different value, social access, and half-life.
+- Raw notes often **lack an intended consumer** — a note without a project, question, person, or decision has no reliable re-entry point after the conference.
+- Event types (tutorials, keynotes, posters, panels, conversations) are **not differentiated**, although they should carry different value, social access, and half-life.
 
-## Governing principles
+Suppress these anti-patterns:
 
-### Target outcomes
+- verbatim transcription;
+- exhaustive capture including material already available in proceedings or preprints;
+- aesthetic refinement of notes during the live event;
+- tag proliferation;
+- leads without owner, next action, or deadline.
 
-The objective is future scientific value rather than exhaustive capture.
+### Target outcomes and success criteria
 
-Each conference note should support one or more outcomes:
+To provide objective is future scientific value, each conference note should support **one or more outcomes**:
 
 - integrate a concept into the research vault;
 - identify a study that belongs in the literature base;
@@ -42,9 +48,7 @@ Each conference note should support one or more outcomes:
 - strengthen a scientific relationship;
 - update the field map that guides future reading and collaboration.
 
-### Success criteria and anti-patterns
-
-Define success criteria before the conference. Examples:
+Define success criteria *before the conference*:
 
 - three promoted claims modify existing question notes;
 - two follow-up messages receive substantive replies;
@@ -52,46 +56,31 @@ Define success criteria before the conference. Examples:
 - one method or dataset enters an active project plan;
 - one final synthesis changes the field map.
 
-Suppress these anti-patterns:
-
-- verbatim transcription;
-- live atomic note writing during sessions;
-- tag proliferation;
-- capture of material already available in proceedings or preprints;
-- aesthetic refinement of notes during the event;
-- leads without owner, next action, or deadline.
-
 ## Information flow pipeline
 
-The workflow therefore starts *before* the conference.
+> [!TIP] The workflow starts *before* the conference.
 
-| Stage | Timing | Function | Output |
-| --- | --- | --- | --- |
-| Prepare | Before the event | Define priorities and create capture shells | Schedule map, target list, empty event notes |
-| Capture | During each event | Preserve high-signal material without losing attention | Fleeting notes |
-| Interpret | Immediately after each event | Convert raw material into understanding | Contribution, assumptions, limits |
-| Connect | Same day | Link the event to the vault | Project links, literature links, people links |
-| Decide | Same day | Select next actions | Questions, tasks, follow-ups |
-| Integrate | After the conference | Move stable material into canonical notes | Atomic notes, literature notes, project updates |
-| Act | After integration | Close the loop with people and projects | Emails, meetings, experiments, reading queue |
+| Stage     | Timing                       | Function                                                  | Output                                                                                              |
+| --------- | ---------------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Prepare   | Before the event             | Define priorities. Create capture shells                  | Questions, schedule map with ranked program, target list of researchers, empty event notes          |
+| Capture   | During each event            | Preserve high-signal material without losing attention    | Fleeting notes                                                                                      |
+| Interpret | Immediately after each event | Convert raw material into understanding                   | Contributions, assumptions, limits. Promote at most three items that are relevant for the questions |
+| Connect   | Same day                     | Link the event to the vault                               | Project links, literature links, people links                                                       |
+| Decide    | Same day                     | Select next actions                                       | Questions, tasks, follow-ups                                                                        |
+| Act       | After integration            | Close the loop with people and projects                   | Emails, meetings, experiments, reading queue                                                        |
+| Integrate | After the conference         | Move stable material into canonical notes                 | Atomic notes, literature notes, project updates                                                     |
+| Clean     | Two weeks after              | Close unanswered leads, remove or delete useless material | Archives of weak capture                                                                            |
 
-> [!TIP] Operating rule
-> Capture belongs inside the event note. Stable knowledge belongs in the canonical note that owns the concept, method, study, person, or project.
 ### Pre-commitment
 
 Before the conference, define question anchors, target people, and decision slots.
 
-Seed 5 to 8 question that define what the conference should answer. Each question note should contain:
+Seed 5 to 8 questions that define what the conference should answer. Each question note should contain:
 
 - Question / Goal
 - Why this matters
 - Current state
-- What would update this question:
-	- Method
-	- Result
-	- Person
-	- Dataset
-	- Objection
+- What would update this question: method, result, person, dataset, objection
 - Conference links
 
 ### Capture
@@ -122,29 +111,19 @@ Valid decisions include:
 - add a project risk;
 - archive the event as low value.
 
-## Temporal cadence
+## Output artifacts
 
-| Time | Required work |
-| --- | --- |
-| Two weeks before | Seed question notes, build the target people list, rank the program, and freeze the Obsidian setup |
-| Each evening | Sweep session notes, promote at most three items, send urgent follow-ups, and update question notes |
-| Three days after | Schedule a two-to-three-hour processing block for claims, leads, people, and project updates |
-| Two weeks after | Close unanswered leads, archive weak capture, and preserve only durable outputs |
+> [!TIP] Separate disposable capture from durable knowledge:
 
-Tool setup should be frozen before the conference starts. Plugin tinkering during the event competes with attention.
+| Layer                  | Function                                                     | Lifecycle                                                   |
+| ---------------------- | ------------------------------------------------------------ | ----------------------------------------------------------- |
+| Event notes            | Fast capture for talks, posters, panels, tutorials, meetings | Temporary: processed, deleted or archived after integration |
+| Conference syntheses   | Field map and action consolidation                           | Kept as conference records                                  |
+| Question / Goals notes | Pre-committed anchors for conference input                   | Revised across events                                       |
+| Lead notes             | Actionable opportunities with owner and deadline             | Closed explicitly                                           |
+| Atomic notes           | Reusable knowledge extracted from events                     | Permanent, durable                                          |
 
-## Capture and knowledge layers
-
-Separate disposable capture from durable knowledge.
-
-| Layer | Function | Lifecycle |
-| --- | --- | --- |
-| Session notes | Fast capture for talks, posters, panels, tutorials, and meetings | Deleted, archived, or processed after integration |
-| Daily syntheses | Same-day field map and action consolidation | Kept as conference records |
-| Question notes | Pre-committed anchors for conference input | Revised across events |
-| Claim notes | Atomic scientific assertions with assumptions and provenance | Permanent |
-| Person notes | Contacts, expertise, shared objects, and follow-up history | Permanent |
-| Lead notes | Actionable opportunities with owner and deadline | Closed explicitly |
+### Event notes
 
 Session notes should carry enough metadata for later aggregation.
 
@@ -163,7 +142,21 @@ affiliation:
 questions:
 ```
 
-The skeleton emitting this block is [the conference session template](../../../utils/templates/capture/session.md); the [admissible values for each key](../../vocabulary.yaml) are declared once and validated on commit.
+### Atomic notes
+
+Use an atomic note when a captured item satisfies at least one criterion / purpose:
+
+| Atomic note type     | Criterion / Purpose                                                                                                                     |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Concept / Claim note | Define and relate a scientific concept, or assertion with assumptions and provenance, that will recur across multiple talks or projects |
+| Method note          | Explain a reusable method that deserves an independent explanation                                                                      |
+| Literature note      | Summarize a study or result that might change the approach or interpretation of a user's project                                        |
+| Contact note         | Track a relevant researcher or laboratory, record expertise, shared objects, and follow-up history                                      |
+| Project opportunity  | Evaluate a possible research direction, or describe an extended action that requires more than a single task checkbox                   |
+| Field map note       | Compare divergences that reveals a field-level fault line: different positions, methods, laboratories, etc                              |
+
+> [!TIP] Extraction rule
+> An event note may link to many atomic notes. Each atomic note should define only one durable object.
 
 ## Networking conversion
 
@@ -182,32 +175,6 @@ Prepare six short prompts before the conference:
 
 Follow-up messages should be sent within 24 to 72 hours. Each message should mention a specific technical detail from the conversation and propose one concrete next step.
 
-## Atomic note strategy
-
-Event notes are temporary containers. Atomic notes hold the reusable knowledge extracted from events.
-
-Use an atomic note when a captured item satisfies at least one criterion:
-
-- a concept will recur across multiple talks or projects;
-- a method deserves an independent explanation;
-- a result changes the interpretation of a project;
-- a disagreement reveals a field-level fault line;
-- a person or laboratory becomes relevant beyond one conversation;
-- an action requires more than a single task checkbox.
-
-Recommended atomic note types:
-
-| Atomic note         | Purpose                                     | Canonical destination                                 |
-| ------------------- | ------------------------------------------- | ----------------------------------------------------- |
-| Concept note        | Define and relate a scientific concept      | `research/definitions/` or a specific research module |
-| Method note         | Explain a reusable method                   | `research/methods/`                                   |
-| Literature note     | Summarize a study                           | `literature/summaries/`                               |
-| Project opportunity | Evaluate a possible research direction      | relevant `projects/<project>/` folder                 |
-| Person note         | Track contact, expertise, and follow-up     | `people/` or conference folder                        |
-| Field map note      | Compare positions, methods, or laboratories | `literature/reviews/` or `research/epistemology/`     |
-
-> [!TIP] Extraction rule
-> An event note may link to many atomic notes. Each atomic note should define only one durable object.
 
 ## Scientific evaluation criteria
 
@@ -319,7 +286,7 @@ tags: [person]
 
 ## Follow-up
 
-- [ ] 
+-
 ```
 
 Relationship labels:
@@ -338,15 +305,15 @@ Daily synthesis should take 20 to 60 minutes. It protects attention during the c
 
 Checklist:
 
-- [ ] Sweep every event note without fully processing all of them.
-- [ ] Add missing metadata: event type, speaker, affiliation, session, tags.
-- [ ] Mark each event with a relevance rating.
-- [ ] Extract action items into the conference action note.
-- [ ] Add high-value people to the people graph.
-- [ ] Add opportunities to the research opportunities note.
-- [ ] Promote at most three items into durable knowledge notes.
-- [ ] Select tomorrow's priority events.
-- [ ] Write one daily synthesis paragraph.
+1. Sweep every event note without fully processing all of them.
+2. Add missing metadata: event type, speaker, affiliation, session, tags.
+3. Mark each event with a relevance rating.
+4. Extract action items into the conference action note.
+5. Add high-value people to the people graph.
+6. Add opportunities to the research opportunities note.
+7. Promote at most three items into durable knowledge notes.
+8. Select tomorrow's priority events.
+9. Write one daily synthesis paragraph.
 
 Daily synthesis template:
 
@@ -394,14 +361,14 @@ The conference is complete only after the following deliverables exist.
 
 End-of-conference checklist:
 
-- [ ] Review every event note.
-- [ ] Delete or archive notes with no reusable value.
-- [ ] Convert high-value capture into atomic notes.
-- [ ] Consolidate duplicate references.
-- [ ] Send follow-up emails within one week.
-- [ ] Add project-specific implications to project notes.
-- [ ] Add selected studies to the reading queue.
-- [ ] Write a final synthesis note.
+- Review every event note.
+- Delete or archive notes with no reusable value.
+- Convert high-value capture into atomic notes.
+- Consolidate duplicate references.
+- Send follow-up emails within one week.
+- Add project-specific implications to project notes.
+- Add selected studies to the reading queue.
+- Write a final synthesis note.
 
 
 ## Post-conference integration process
@@ -511,7 +478,7 @@ tags: [conference]
 
 ## Action register
 
-- [ ] 
+-
 
 ## Final synthesis
 

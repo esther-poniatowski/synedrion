@@ -68,12 +68,12 @@ The actions layer converts attention into commitments.
 
 Actions:
 
-- [ ] Ask:
-- [ ] Read:
-- [ ] Email:
-- [ ] Add to project:
-- [ ] Create atomic note:
-- [ ] Test in model or analysis:
+- Ask:
+- Read:
+- Email:
+- Add to project:
+- Create atomic note:
+- Test in model or analysis:
 
 ## Event-specific templates
 
@@ -128,10 +128,10 @@ tags:
 
 ## Actions
 
-- [ ] Follow-up question:
-- [ ] Reading:
-- [ ] Contact:
-- [ ] Vault update:
+- Follow-up question:
+- Reading:
+- Contact:
+- Vault update:
 ```
 
 ### Tutorial
@@ -175,10 +175,10 @@ tags:
 
 ## Actions
 
-- [ ] Reproduce example:
-- [ ] Create method note:
-- [ ] Add package or resource to project notes:
-- [ ] Schedule practice block:
+- Reproduce example:
+- Create method note:
+- Add package or resource to project notes:
+- Schedule practice block:
 ```
 
 ### Contributed talk
@@ -222,10 +222,10 @@ tags:
 
 ## Actions
 
-- [ ] Ask speaker:
-- [ ] Read study:
-- [ ] Add comparison note:
-- [ ] Test idea:
+- Ask speaker:
+- Read study:
+- Add comparison note:
+- Test idea:
 ```
 
 ### Poster
@@ -271,10 +271,10 @@ tags:
 
 ## Actions
 
-- [ ] Email presenter:
-- [ ] Request manuscript or code:
-- [ ] Add person note:
-- [ ] Create research opportunity:
+- Email presenter:
+- Request manuscript or code:
+- Add person note:
+- Create research opportunity:
 ```
 
 ### Debate or panel
@@ -315,9 +315,9 @@ tags:
 
 ## Actions
 
-- [ ] Map positions:
-- [ ] Read representative studies:
-- [ ] Add open question:
+- Map positions:
+- Read representative studies:
+- Add open question:
 ```
 
 ### Networking conversation
@@ -361,10 +361,10 @@ tags: [conference/person]
 
 ## Actions
 
-- [ ] Send follow-up:
-- [ ] Share material:
-- [ ] Schedule meeting:
-- [ ] Add to people graph:
+- Send follow-up:
+- Share material:
+- Schedule meeting:
+- Add to people graph:
 ```
 
 ## Networking conversion
@@ -525,7 +525,7 @@ tags: [person]
 
 ## Follow-up
 
-- [ ] 
+-
 ```
 
 Relationship labels:
@@ -544,15 +544,15 @@ Daily synthesis should take 20 to 60 minutes. It protects attention during the c
 
 Checklist:
 
-- [ ] Sweep every event note without fully processing all of them.
-- [ ] Add missing metadata: aliases, kind, speaker, affiliation, tags.
-- [ ] Mark each event with a relevance rating.
-- [ ] Extract action items into the conference action note.
-- [ ] Add high-value people to the people graph.
-- [ ] Add opportunities to the research opportunities note.
-- [ ] Promote at most three items into durable knowledge notes.
-- [ ] Select tomorrow's priority events.
-- [ ] Write one daily synthesis paragraph.
+1. Sweep every event note without fully processing all of them.
+2. Add missing metadata: aliases, kind, speaker, affiliation, tags.
+3. Mark each event with a relevance rating.
+4. Extract action items into the conference action note.
+5. Add high-value people to the people graph.
+6. Add opportunities to the research opportunities note.
+7. Promote at most three items into durable knowledge notes.
+8. Select tomorrow's priority events.
+9. Write one daily synthesis paragraph.
 
 Daily synthesis template:
 
@@ -600,14 +600,14 @@ The conference is complete only after the following deliverables exist.
 
 End-of-conference checklist:
 
-- [ ] Review every event note.
-- [ ] Delete or archive notes with no reusable value.
-- [ ] Convert high-value capture into atomic notes.
-- [ ] Consolidate duplicate references.
-- [ ] Send follow-up emails within one week.
-- [ ] Add project-specific implications to project notes.
-- [ ] Add selected studies to the reading queue.
-- [ ] Write a final synthesis note.
+- Review every event note.
+- Delete or archive notes with no reusable value.
+- Convert high-value capture into atomic notes.
+- Consolidate duplicate references.
+- Send follow-up emails within one week.
+- Add project-specific implications to project notes.
+- Add selected studies to the reading queue.
+- Write a final synthesis note.
 
 ## Temporal cadence
 
@@ -748,7 +748,7 @@ tags: [conference]
 
 ## Action register
 
-- [ ] 
+-
 
 ## Final synthesis
 
