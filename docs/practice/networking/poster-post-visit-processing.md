@@ -15,12 +15,12 @@ tags: []
 
 ## Sequence
 
-- [ ] Photograph only the figures, their printed values, and the reference list.
-- [ ] Hold the images outside the tracked tree, in a directory the repository excludes by name.
-- [ ] Transcribe each photographed poster into one trace, before leaving the venue.
-- [ ] Delete each image once its trace passes the discard test.
-- [ ] Rank the traces by bearing and by contact value.
-- [ ] Draft messages down the ranking, then record each outcome. Each retained trace carries a sending date, fixed at triage.
+1. Photograph only the figures, their printed values, and the reference list.
+2. Hold the images outside the tracked tree, in a directory the repository excludes by name.
+3. Transcribe each photographed poster into one trace, before leaving the venue.
+4. Delete each image once its trace passes the discard test.
+5. Rank the traces by bearing and by contact value.
+6. Draft messages down the ranking, then record each outcome. Each retained trace carries a sending date, fixed at triage.
 
 ## From photograph to trace
 
@@ -29,7 +29,7 @@ tags: []
 - an image cannot be searched, linked, or cited;
 - the photographs of one session weigh tens of megabytes, and are therefore too heavy to enter the vault.
 
-[The repository admits source and excludes reference image corpora](../../version-control.md), so the images stay in a directory named in the ignore rules.
+[The repository admits source and excludes reference image corpora](../../rules/version-control.md), so the images stay in a directory named in the ignore rules.
 
 **Solution**: Extract an actionable trace from:
 
@@ -101,6 +101,6 @@ Exceptions:
 ## Filing the outputs
 
 - The trace joins the note for that poster session under `conferences/`.
-- The presenter's profile is filed under `contacts/`, where [each exchange is recorded with the opening put to them and the reply](../../contact-profiles.md).
+- The presenter's profile is filed under `contacts/`, where [each exchange is recorded with the opening put to them and the reply](../../rules/contact-profiles.md).
 - Each work cited on a poster is registered in the reference library once transcribed.
 - The messages sit in one follow-up module per event under `discussions/`, one record per recipient.
