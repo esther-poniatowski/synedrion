@@ -24,7 +24,7 @@ tags: []
 
 ## From photograph to trace
 
-**Problem**: Two properties disqualify a photograph as a record:
+**Problem**: A photograph is disqualified as a record by either of these properties:
 
 - an image cannot be searched, linked, or cited;
 - the photographs of one session weigh tens of megabytes, and are therefore too heavy to enter the vault.
@@ -57,7 +57,7 @@ tags: []
 | References  | works cited on the poster                                             |
 | Bearing     | project for which the poster's work matters, and why                  |
 | Exchange    | date, subject discussed, question raised                              |
-| Disposition | one of the four outcomes, and the sending date when a message is owed |
+| Disposition | the outcome reached, and the sending date when a message is owed |
 
 ### Scientific bearing against Contact value
 
