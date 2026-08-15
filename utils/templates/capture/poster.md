@@ -11,6 +11,8 @@ presenter:
 relevance:
 affiliation:
 poster-number:
+poster-page:
+extended-abstract:
 contact:
 ---
 
