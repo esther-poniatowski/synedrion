@@ -13,7 +13,6 @@ affiliation:
 poster-number:
 conference-page:
 extended-abstract:
-contact:
 ---
 
 # {{date}} — poster — {{presenter}} — {{title}}
