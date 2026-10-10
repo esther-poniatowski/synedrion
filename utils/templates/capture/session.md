@@ -22,11 +22,11 @@ questions:
 
 ## Live capture
 
-- `>>`
-- `??`
-- `!!`
-- `->`
-- `~`
+- `>>` load-bearing claim, with its stated assumptions:
+- `??` objection, doubt, or question:
+- `!!` connection to a question or a project of the vault:
+- `->` lead to read, implement, contact, or test:
+- `~` tacit or social information, names of people and laboratories:
 
 ## Before leaving
 
