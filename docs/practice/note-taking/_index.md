@@ -2,10 +2,9 @@
 role: index
 status: deprecated
 index: "[Practice](docs/practice/_index.md)"
-aliases:
-  - note-taking
-  - Note-taking
+aliases: ["Note-taking"]
 tags: []
+purpose: "converts a scientific event into material that re-enters the research programme, by filtering for what proceedings and recordings will not preserve"
 ---
 
 # Note-taking
