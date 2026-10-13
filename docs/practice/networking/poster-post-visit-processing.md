@@ -2,10 +2,9 @@
 role: procedure
 status: draft
 index: "[Networking](docs/practice/networking/_index.md)"
-aliases:
-  - Visited posters
-  - Poster processing
+aliases: ["Processing visited posters", "Visited posters", "Poster processing"]
 tags: []
+purpose: "drafts the message initiated after visiting a relevant poster"
 ---
 
 # Processing visited posters
