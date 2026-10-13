@@ -1,0 +1,12 @@
+# Type of index, composed of parts as the decision on index types fixes.
+
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: index-types/event.schema.yaml
+schema_version: 1
+title: Index at the root of an event, such as a conference
+x-default-mode: registry
+x-location: 'conferences/*/_index.md'
+allOf:
+  - $ref: part-base.schema.yaml
+  - $ref: part-dated.schema.yaml
+  - $ref: part-event.schema.yaml

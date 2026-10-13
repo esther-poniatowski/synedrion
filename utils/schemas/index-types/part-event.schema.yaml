@@ -1,0 +1,19 @@
+# Part of the type gathering the material of one event.
+
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: index-types/part-event.schema.yaml
+schema_version: 1
+title: Event part of an index
+type: object
+properties:
+  location:
+    type: string
+    description: The place of the event.
+  website:
+    type: string
+    pattern: '^https?://\S+$'
+    description: The website of the event.
+  contacts:
+    type: array
+    items: {type: string}
+    description: The ids of the contact profiles of the researchers met at the event.
