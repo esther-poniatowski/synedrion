@@ -2,11 +2,9 @@
 role: procedure
 status: deprecated
 index: "[Note-taking](docs/practice/note-taking/_index.md)"
-aliases:
-  - conference note-taking
-  - conference workflow
-  - academic conference workflow
+aliases: ["Academic conference note-taking in Obsidian", "conference note-taking", "conference workflow", "academic conference workflow"]
 tags: []
+purpose: "treats a conference as an input pipeline, from raw capture to durable notes, requiring every event to terminate in an explicit decision"
 ---
 
 # Academic conference note-taking in Obsidian
