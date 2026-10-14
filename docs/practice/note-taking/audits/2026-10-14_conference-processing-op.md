@@ -33,8 +33,8 @@ Targets:
 | Practice | Where | Form |
 | --- | --- | --- |
 | Screening the programme against the open questions of named projects | [Session A screening](../../../../conferences/2026-08-cognitive-computational-neuroscience/posters-a/_index.md) | Stated 0–3 grading rule, one "Bearing" sentence per poster, 43 of 99 posters kept |
-| One table per block of talks | [Theory and methods talks](../../../../conferences/2026-08-cognitive-computational-neuroscience/2026-08-05_talks_theory-methods.md) | Title, authors, content and bearing |
-| Triage of people met against a stated criterion | [Mind Matching triage](../../../../conferences/2026-08-cognitive-computational-neuroscience/2026-08-03_networking_mind-matching.md) | Relevance plus a Decision column, then profiles in `contacts/` |
+| One table per block of talks | [Theory and methods talks](../../../../conferences/2026-08-cognitive-computational-neuroscience/talks_theory-methods.md) | Title, authors, content and bearing |
+| Triage of people met against a stated criterion | [Mind Matching triage](../../../../conferences/2026-08-cognitive-computational-neuroscience/networking_mind-matching.md) | Relevance plus a Decision column, then profiles in `contacts/` |
 | Follow-up actions recorded as tasks | `TODO.md` files | Inline tasks with dates, following the task-tracking rule, instead of the method's lead notes |
 
 **5. Unprocessed material remains.**
