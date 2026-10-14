@@ -91,31 +91,31 @@ Networking stays in its own module, and the note-taking method only links to it.
 
 Each step revises one note of the method and applies it to the CCN records in the same pass. Every batch starts with a pilot on one or two records, so a flaw in the note is fixed before it reaches every file.
 
-- [ ] **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](../../../../docs/practice/networking/poster-visitor-follow-up.md).
-- [ ] **Step 1 — Split and prune the method.**
+- **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](../../../../docs/practice/networking/poster-visitor-follow-up.md).
+- **Step 1 — Split and prune the method.**
   - Move the content that survives from `academic-conference-note-taking.md` into the new notes, and delete the parts that other files own.
   - Update the note-taking index, lift the `deprecated` status, and resolve the ==FIX== marker in the [conferences index](../../../../conferences/_index.md).
-- [ ] **Step 2 — Template and metadata.**
+- **Step 2 — Template and metadata.**
   - Merge "One-line triage" and "Before leaving" into one closing block, as your CCN task list already suggests.
   - Add a key naming the projects a session bears on, if you approve it.
   - Mark the 7 unattended sessions `attended: false`.
   - Apply this to the 37 records: the empty template block is replaced and the notes are kept.
-- [ ] **Step 3 — Grade every record against the projects.** Grade the 7 ungraded records, and give all 37 a project and a bearing sentence.
-- [ ] **Step 4 — Process the sessions.**
+- **Step 3 — Grade every record against the projects.** Grade the 7 ungraded records, and give all 37 a project and a bearing sentence.
+- **Step 4 — Process the sessions.**
   - Pilot on Michel (CCS) and on the Representations or Transformations debate (CCN), then wait for your review.
   - Process the other 12 records graded 2–3.
   - Close the 16 records graded 0–1 with one decision each.
   - Change each status from `inbox` to the outcome.
-- [ ] **Step 5 — Posters.**
+- **Step 5 — Posters.**
   - Read the 41 photographs and identify each poster number and title.
   - Add rows to the tables for sessions A and E.
   - Settle sessions B, C, D and F.
   - Delete the photographs only after you approve.
-- [ ] **Step 6 — Close each event.**
+- **Step 6 — Close each event.**
   - Move the opening-remarks notes out of the indexes into session records, and fill or remove the empty QUESTION callout.
   - Consolidate the task lists and add links back from the project notes.
   - Settle the YouTube backlog.
-- [ ] **Step 7 — Validation.** After each step, run the [commit checkers](../../../../docs/rules/validation.md) and make one commit on `main`.
+- **Step 7 — Validation.** After each step, run the [commit checkers](../../../../docs/rules/validation.md) and make one commit on `main`.
 
 When writing the method notes, load the prose skills that this repository requires (`audit-protocol`, `prose-writing-style`, `reasoning-and-exposition`, `markdown-syntax`).
 
