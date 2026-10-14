@@ -16,22 +16,16 @@ questions:
 
 # {{title}}
 
-## One-line triage
+## Projects
 
-- Tier: central | adjacent | skip
-- Why:
+- **{{project}}**: {{reason why the material bears on that project}}
 
 ## Live capture
 
-- `>>` load-bearing claim, with its stated assumptions:
-- `??` objection, doubt, or question:
-- `!!` connection to a question or a project of the vault:
-- `->` lead to read, implement, contact, or test:
-- `~` tacit or social information, names of people and laboratories:
+-
 
-## Before leaving
+## Outcome
 
-- Best question:
-- One decision:
-- Follow-up:
-
+- **Decision**: {{Integrated or Dropped}}
+- **Owners**: {{links to the canonical owners of the integrated material, when Integrated}}
+- **Reason**: {{one reason, when Dropped}}

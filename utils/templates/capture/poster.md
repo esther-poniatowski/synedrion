@@ -18,23 +18,20 @@ extended-abstract:
 
 # {{title}}
 
-## Before speaking
+## Projects
 
-- Why this poster:
-- Ask first:
+- **{{project}}**: {{reason why the material bears on that project}}
 
-## After leaving
+## Question to ask
 
-- Problem:
-- Main result:
-- What failed:
-- Failure condition:
-- Useful detail:
-- Shared object:
-- `->`
+- {{question prepared from the screening of the session}}
 
-## Decision
+## Live capture
 
-- follow up | read | test | archive:
-- Deadline:
+-
 
+## Outcome
+
+- **Decision**: {{Integrated or Dropped}}
+- **Owners**: {{links to the canonical owners of the integrated material, when Integrated}}
+- **Reason**: {{one reason, when Dropped}}
