@@ -5,6 +5,7 @@ index: "[Conference procedure audits](docs/practice/note-taking/audits/_index.md
 aliases:
   - Audit of the conference procedure - OP version
 tags: []
+date: "2026-10-14"
 purpose: "diagnoses why the August conference records stayed unprocessed, and plans how to revise the procedure while applying the revised procedure to those records"
 targets:
   - "[Conference session skeleton](utils/templates/capture/session.md)"

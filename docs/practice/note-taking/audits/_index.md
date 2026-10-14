@@ -14,7 +14,7 @@ groups:
 # Conference procedure audits
 
 <!-- index groups -->
-- [Audit of the conference procedure - OP version](2026-10-14_conference-processing-op.md): diagnoses why the August conference records stayed unprocessed, and plans how to revise the procedure while applying the revised procedure to those records
-- [Audit of the conference procedure after Cognitive Computational Neuroscience 2026](2026-10-14_conference-processing-after-ccn-2026.md): assesses three routes for closing the CCN 2026 records and governing future conference capture
-- [Synthesis of the conference procedure audits](2026-10-14_conference-processing-synthesis.md): settles one route for revising the conference procedure and closing the August records, from two audits and the answers of the researcher
+- [Audit of the conference procedure - OP version](conference-processing-op.md): diagnoses why the August conference records stayed unprocessed, and plans how to revise the procedure while applying the revised procedure to those records
+- [Audit of the conference procedure after Cognitive Computational Neuroscience 2026](conference-processing-after-ccn-2026.md): assesses three routes for closing the CCN 2026 records and governing future conference capture
+- [Synthesis of the conference procedure audits](conference-processing-synthesis.md): settles one route for revising the conference procedure and closing the August records, from two audits and the answers of the researcher
 <!-- /index -->

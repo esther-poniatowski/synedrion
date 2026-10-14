@@ -5,18 +5,19 @@ index: "[Conference procedure audits](docs/practice/note-taking/audits/_index.md
 aliases:
   - Synthesis of the conference procedure audits
 tags: []
+date: "2026-10-14"
 purpose: "settles one route for revising the conference procedure and closing the August records, from two audits and the answers of the researcher"
 targets:
-  - "[Closure audit](docs/practice/note-taking/audits/2026-10-14_conference-processing-after-ccn-2026.md)"
-  - "[OP audit](docs/practice/note-taking/audits/2026-10-14_conference-processing-op.md)"
+  - "[Closure audit](docs/practice/note-taking/audits/conference-processing-after-ccn-2026.md)"
+  - "[OP audit](docs/practice/note-taking/audits/conference-processing-op.md)"
 ---
 
 # Synthesis of the conference procedure audits
 
 One route is settled here for two tasks: revising the conference procedure, and closing the August records with the revised procedure. The route draws on three sources:
 
-- the [closure audit](2026-10-14_conference-processing-after-ccn-2026.md);
-- the [OP audit](2026-10-14_conference-processing-op.md);
+- the [closure audit](conference-processing-after-ccn-2026.md);
+- the [OP audit](conference-processing-op.md);
 - the answers of the researcher, recorded at the end of the OP audit.
 
 > [!TIP] Precedence between the sources

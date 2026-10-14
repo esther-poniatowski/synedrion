@@ -5,6 +5,7 @@ index: "[Conference procedure audits](docs/practice/note-taking/audits/_index.md
 aliases:
   - Audit of the conference procedure after Cognitive Computational Neuroscience 2026
 tags: []
+date: "2026-10-14"
 purpose: "assesses three routes for closing the CCN 2026 records and governing future conference capture"
 targets:
   - "[Conference session skeleton](utils/templates/capture/session.md)"
