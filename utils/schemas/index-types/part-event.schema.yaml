@@ -13,6 +13,10 @@ properties:
     type: string
     pattern: '^https?://\S+$'
     description: The website of the event.
+  recording:
+    type: string
+    pattern: '^https?://\S+$'
+    description: The page gathering the recordings of the sessions, such as a video channel.
   contacts:
     type: array
     items: {type: string}
