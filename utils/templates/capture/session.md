@@ -13,7 +13,7 @@ affiliation:
 questions:
 ---
 
-# {{date}} — {{presenter}} — {{title}}
+# {{title}}
 
 ## One-line triage
 

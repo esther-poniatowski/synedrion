@@ -15,7 +15,7 @@ conference-page:
 extended-abstract:
 ---
 
-# {{date}} — poster — {{presenter}} — {{title}}
+# {{title}}
 
 ## Before speaking
 
