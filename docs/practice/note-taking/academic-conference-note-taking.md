@@ -316,7 +316,7 @@ Checklist:
 Daily synthesis template:
 
 ```markdown
-# {{date}} — daily conference synthesis
+# {{title}}
 
 ## Field map update
 
