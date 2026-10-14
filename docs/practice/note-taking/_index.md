@@ -1,13 +1,14 @@
 ---
 role: index
-status: deprecated
+status: wip
 index: "[Practice](docs/practice/_index.md)"
 aliases: ["Note-taking"]
 tags: []
 purpose: "converts a scientific event into material that re-enters the research programme"
-index_type: registry
+index_type: module
+sequence: [programme-screening.md, live-capture.md, record-closure.md, conference-closure.md]
 groups:
-  - {"id": "procedures", "heading": "Procedures", "where": {"role": ["procedure"]}, "show": ["purpose"]}
+  - {"id": "procedures", "heading": "Procedures", "mode": "sequence", "where": {"role": ["procedure"]}, "show": ["purpose"]}
   - {"id": "audits", "heading": "Audits", "where": {"role": ["index"]}, "show": ["purpose"]}
 ---
 
@@ -16,7 +17,10 @@ groups:
 <!-- index groups -->
 ## Procedures
 
-- [Academic conference note-taking in Obsidian](academic-conference-note-taking.md): treats a conference as an input pipeline, from raw capture to durable notes, requiring every event to terminate in an explicit decision
+- [Programme screening](programme-screening.md): selects the sessions and the posters of an event that bear on the active projects, before the event opens
+- [Live capture](live-capture.md): limits the work owed during an event to free capture and to urgent acts
+- [Record closure](record-closure.md): ends each capture record of an event in one outcome, once the event is over
+- [Conference closure](conference-closure.md): settles the records, the photographs and the task lists of an event, so that the event can be declared closed
 
 ## Audits
 
