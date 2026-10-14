@@ -8,7 +8,8 @@ event:
 day:
 kind:
 presenter:
-relevance:
+outputs:      # claim | method | question | reference | contact; set at closure
+bearing:      # direct | indirect | none; set at closure
 affiliation:
 questions:
 ---
