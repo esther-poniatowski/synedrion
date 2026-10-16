@@ -1,15 +1,15 @@
 ---
 role: audit
 status: draft
-index: "[Conference procedure audits](docs/practice/note-taking/audits/_index.md)"
+index: "[Conference procedure audits](docs/practice/note-taking/_audits/_index.md)"
 aliases:
   - Synthesis of the conference procedure audits
 tags: []
 date: "2026-10-14"
 purpose: "settles one route for revising the conference procedure and closing the August records, from two audits and the answers of the researcher"
 targets:
-  - "[Closure audit](docs/practice/note-taking/audits/conference-processing-after-ccn-2026.md)"
-  - "[OP audit](docs/practice/note-taking/audits/conference-processing-op.md)"
+  - "[Closure audit](docs/practice/note-taking/_audits/conference-processing-after-ccn-2026.md)"
+  - "[OP audit](docs/practice/note-taking/_audits/conference-processing-op.md)"
 ---
 
 # Synthesis of the conference procedure audits

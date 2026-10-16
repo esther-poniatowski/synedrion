@@ -24,5 +24,5 @@ groups:
 
 ## Audits
 
-- [Conference procedure audits](audits/_index.md): gathers the audits of proposed changes to the conference procedure, before those changes are adopted
+- [Conference procedure audits](_audits/_index.md): gathers the audits of proposed changes to the conference procedure, before those changes are adopted
 <!-- /index -->

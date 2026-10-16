@@ -1,7 +1,7 @@
 ---
 role: audit
 status: draft
-index: "[Conference procedure audits](docs/practice/note-taking/audits/_index.md)"
+index: "[Conference procedure audits](docs/practice/note-taking/_audits/_index.md)"
 aliases:
   - Audit of the conference procedure - OP version
 tags: []
@@ -44,7 +44,7 @@ Targets:
 - 7 sessions were unattended or never processed. None carries the `attended: false` key that the vocabulary provides for this case.
 
 **6. Some files conflict with existing rules.**
-- The CCN task "Remove date from the file names" contradicts the [naming rule](../../../../docs/rules/naming-patterns.md). That rule keeps the date prefix for event records and uses the Tsao file as its example.
+- The CCN task "Remove date from the file names" contradicts the [naming rule](../../../rules/naming-patterns.md). That rule keeps the date prefix for event records and uses the Tsao file as its example.
 - Both satellite indexes contain the notes taken during the opening remarks, although indexes should stay lightweight. The Human Brain Computation index also has an empty QUESTION callout.
 - The method repeats content that other files already own:
   - networking is covered by the [networking procedures](../../networking/_index.md);
@@ -92,7 +92,7 @@ Networking stays in its own module, and the note-taking method only links to it.
 
 Each step revises one note of the method and applies it to the CCN records in the same pass. Every batch starts with a pilot on one or two records, so a flaw in the note is fixed before it reaches every file.
 
-- **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](../../../../docs/practice/networking/poster-visitor-follow-up.md).
+- **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](../../networking/poster-visitor-follow-up.md).
 - **Step 1 — Split and prune the method.**
   - Move the content that survives from `academic-conference-note-taking.md` into the new notes, and delete the parts that other files own.
   - Update the note-taking index, lift the `deprecated` status, and resolve the ==FIX== marker in the [conferences index](../../../../conferences/_index.md).
@@ -116,7 +116,7 @@ Each step revises one note of the method and applies it to the CCN records in th
   - Move the opening-remarks notes out of the indexes into session records, and fill or remove the empty QUESTION callout.
   - Consolidate the task lists and add links back from the project notes.
   - Settle the YouTube backlog.
-- **Step 7 — Validation.** After each step, run the [commit checkers](../../../../docs/rules/validation.md) and make one commit on `main`.
+- **Step 7 — Validation.** After each step, run the [commit checkers](../../../rules/validation.md) and make one commit on `main`.
 
 When writing the method notes, load the prose skills that this repository requires (`audit-protocol`, `prose-writing-style`, `reasoning-and-exposition`, `markdown-syntax`).
 

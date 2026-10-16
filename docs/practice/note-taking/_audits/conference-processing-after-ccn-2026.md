@@ -1,7 +1,7 @@
 ---
 role: audit
 status: draft
-index: "[Conference procedure audits](docs/practice/note-taking/audits/_index.md)"
+index: "[Conference procedure audits](docs/practice/note-taking/_audits/_index.md)"
 aliases:
   - Audit of the conference procedure after Cognitive Computational Neuroscience 2026
 tags: []
