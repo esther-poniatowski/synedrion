@@ -15,7 +15,7 @@ During an event, each record receives free capture, and the record is interprete
 
 1. At the start of a session, open its record: the record prepared at [programme screening](programme-screening.md), or a new record made from the [session skeleton](../../../utils/templates/capture/session.md).
 2. Capture freely in the `Live capture` section, with priority to the material absent from every published source.
-3. At the end of the session, note an [output kind](../../../config/vocabulary.yaml) when the kind is already evident. No other field is owed.
+3. At the end of the session, note an [output kind](../../../specs/vocabulary/keys.yml) when the kind is already evident. No other field is owed.
 4. Record each urgent act on the same day, as a task in the task list of the event.
 5. Leave the record in the status `inbox`. A session prepared and not followed receives `attended: false`.
 

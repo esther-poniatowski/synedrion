@@ -13,7 +13,7 @@ After an event, each capture record ends as `Integrated` or as `Dropped`. A reco
 
 ## Sequence
 
-1. Order the records by [bearing level](../../../config/vocabulary.yaml): `direct` first, then `indirect`, then the records without a level. Within one level, close first the records already cited by other notes.
+1. Order the records by [bearing level](../../../specs/vocabulary/keys.yml): `direct` first, then `indirect`, then the records without a level. Within one level, close first the records already cited by other notes.
 2. Link each record to the notes that already cite it, before deriving any new output.
 3. Fill the `Projects` section, naming each consuming project with its reason, and confirm or revise `bearing`.
 4. Select the material of the record by output kind, and incorporate each item into its destination, with the work owed at the bearing level of the record.

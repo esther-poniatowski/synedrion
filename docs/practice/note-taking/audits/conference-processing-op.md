@@ -130,5 +130,5 @@ When writing the method notes, load the prose skills that this repository requir
    *Answer*: Drop the date, which is not relevant. The important aspects of a note is their topic and presenter. The date can be recovered from a metadata field.
 4. **The 7 unattended sessions:** should they be processed from the YouTube recordings, or closed as `attended: false`? 
    *Answer*: Settle this question per session, depending on the estimated relevance. Attended sessions can also benefit from processing their respective recordings.
-5. **Project field:** should the project a session bears on be a new metadata key (this changes the [key vocabulary](../../../../config/vocabulary.yaml)) or a section in the note body? 
+5. **Project field:** should the project a session bears on be a new metadata key (this changes the [key vocabulary](../../../../specs/vocabulary/keys.yml)) or a section in the note body? 
    *Answer*: A section that lists the projects, each with a brief specification of why this session might be relevant.
