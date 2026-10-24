@@ -22,6 +22,10 @@ extended-abstract:
 
 - **{{project}}**: {{reason why the material bears on that project}}
 
+## Works presented
+
+- [{{title of the work}}]({{address of the preprint or of the publication}}): {{status of the work, such as preprint, under review or published, with its venue}}
+
 ## Question to ask
 
 - {{question prepared from the screening of the session}}
