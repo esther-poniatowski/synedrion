@@ -16,10 +16,11 @@ After an event, each capture record ends as `Integrated` or as `Dropped`. A reco
 1. Order the records by [bearing level](../../../specs/vocabulary/keys.yml): `direct` first, then `indirect`, then the records without a level. Within one level, close first the records already cited by other notes.
 2. Link each record to the notes that already cite it, before deriving any new output.
 3. Fill the `Projects` section, naming each consuming project with its reason, and confirm or revise `bearing`.
-4. Select the material of the record by output kind, and incorporate each item into its destination, with the work owed at the bearing level of the record.
-5. For a `direct` record, check each claim against its publication or its recording before the claim enters a durable note.
-6. Fill the `Outcome` block, and set `outputs`. An `Integrated` record moves to `stable`, and a `Dropped` record moves to `archived`.
-7. Delete the raw capture once each selected item has reached its owner.
+4. Complete `Works presented`, and replace the preprint of each work by its publication when the work is published.
+5. Select the material of the record by output kind, and incorporate each item into its destination, with the work owed at the bearing level of the record.
+6. For a `direct` record, check each claim against its publication or its recording before the claim enters a durable note.
+7. Fill the `Outcome` block, and set `outputs`. An `Integrated` record moves to `stable`, and a `Dropped` record moves to `archived`.
+8. Delete the raw capture once each selected item has reached its owner.
 
 ## Closure rule
 
@@ -61,4 +62,5 @@ Each kind of selected material has its own destination and completion test. Each
 - A durable output cites its record, and the record links to the output without restating the content of the output.
 - A record keeps only its own material, with links to the owners of the remaining material.
 - No file is created solely to preserve raw capture. Version history serves only for emergency recovery.
+- The `Works presented` section stays open after closure, until each work presented is published.
 - Each pending act is recorded in the narrowest task list.
