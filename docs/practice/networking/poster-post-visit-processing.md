@@ -102,4 +102,4 @@ Exceptions:
 - The trace joins the note for that poster session under `conferences/`.
 - The presenter's profile is filed under `contacts/`, where [each exchange is recorded with the opening put to them and the reply](../../rules/contact-profiles.md).
 - Each work cited on a poster is registered in the reference library once transcribed.
-- The messages sit in one follow-up module per event under `discussions/`, one record per recipient.
+- The outputs under `exchanges/` follow the [exchange filing rules](../../rules/organization.md#^scientific-exchanges).
