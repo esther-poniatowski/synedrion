@@ -83,7 +83,7 @@ Two counts differ between the audits, and a third is stated by one audit alone. 
 | --- | --- | --- | --- |
 | Photographs of poster session A | 22 | 23 | 23 |
 | Unattended sessions | 7, in its list of decisions | 3 | 3, marked as unattended in the CCN index; the four other records without a rating hold missed or programme-only capture |
-| Files in `contacts/`, `discussions/` and `projects/` citing August records | not counted | 23 | 23 |
+| Files in `contacts/`, `exchanges/` and `projects/` citing August records | not counted | 23 | 23 |
 
 ## Divergences and resolutions
 

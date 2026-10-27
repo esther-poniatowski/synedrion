@@ -42,7 +42,7 @@ The August corpus distinguishes successful capture from unfinished closure.
 | --- | --- | --- |
 | Scientific records | All 37 records remain `inbox`, although 30 contain substantive capture. No record names its presenter or a governing question. | Status and required metadata do not reveal which records have already served the research programme. |
 | Relevance values | Eight records are rated 3, six are rated 2, twelve are rated 1 and four are rated 0. Seven remain unrated. | The `relevance` field can order the work, but it cannot determine the outcome. |
-| Existing use | Twenty-three files in `contacts/`, `discussions/` and `projects/` cite August records. | Some records already support durable outputs despite their `inbox` status. |
+| Existing use | Twenty-three files in `contacts/`, `exchanges/` and `projects/` cite August records. | Some records already support durable outputs despite their `inbox` status. |
 | Empty records | Four records are empty. Three further records contain only programme details. | Unattended events, missed capture and unprocessed records require distinct outcomes. |
 | Satellite indexes | One satellite index lists only one talk. The other lists no talk. Both depend on dynamic queries and contain opening remarks. | The same files guide the reader, preserve raw capture and synthesize scientific content. |
 | Poster records | Poster A screens 43 posters and has 23 photographs. Poster E has 19 photographs without an equivalent screening record. | The photographs cannot yet be retained or discarded by a recorded criterion. |
