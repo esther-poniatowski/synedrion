@@ -67,7 +67,7 @@ Each audit also proposes refinements absent from the other, and the answers of t
 | No fixed success counts | Closure audit | The procedure sets no target number of promoted claims or replies. |
 | Conditional synthesis | Closure audit | A synthesis across events is written only when the comparison yields a result absent from each record. |
 | Staged status of the procedure | Closure audit | The procedure moves from `wip` to `draft` once the August records close, and to `stable` after a live test. |
-| Programme screened in advance | OP audit | Before an event, each programme item receives a bearing level, as in the [session A screening](../../../../conferences/2026-08-cognitive-computational-neuroscience/posters-a/_index.md). The screening names the consumers before any capture. |
+| Programme screened in advance | OP audit | Before an event, each programme item receives a bearing level, as in the [session A screening](../../../../conferences/2026-08_ccn/posters-a/_index.md). The screening names the consumers before any capture. |
 | One note per phase | OP audit | Four notes, one per phase of an event, replace the deprecated procedure. The OP audit proposed a fifth note for poster photographs, but the [procedure for visited posters](../../networking/poster-post-visit-processing.md) already owns that step. |
 | Content owned by another module | OP audit | Content already owned by another module, such as networking or contact profiles, stays in that module, and the procedure links to the module. |
 | Practices codified | OP audit | The table per block of talks and the triage table with a decision column become forms of the procedure. |
@@ -97,7 +97,7 @@ Seven divergences remain, either between the two audits or between an audit and 
 ### Output kinds and bearing
 
 - **Positions.** In the OP audit, a grade from 0 to 3 sets how deeply a record is processed, with one threshold at 2. In the closure audit, the grade only orders the work, and the closure rule chooses the outcome. The researcher replaces the grade with keywords naming the intended use, and separates the depth owed to a former 3 from the depth owed to a former 2.
-- **Resolution.** Two keys replace the grade. The former grade fixed two independent judgments at once, as the [grading rule of poster session A](../../../../conferences/2026-08-cognitive-computational-neuroscience/posters-a/_index.md) shows: the kind of material, and how directly that material bears on an open question. The key `outputs` records the first judgment, and the key `bearing` records the second.
+- **Resolution.** Two keys replace the grade. The former grade fixed two independent judgments at once, as the [grading rule of poster session A](../../../../conferences/2026-08_ccn/posters-a/_index.md) shows: the kind of material, and how directly that material bears on an open question. The key `outputs` records the first judgment, and the key `bearing` records the second.
 
 **Output kinds.** Each value names one kind of selected material, with its destination and its completion test. One record may supply several kinds, so the plural key `outputs` holds the union of the kinds over all selected items of the record. Each completion test states the work owed at `direct` bearing: ^output-kinds
 

@@ -9,9 +9,9 @@ date: "2026-10-14"
 purpose: "diagnoses why the August conference records stayed unprocessed, and plans how to revise the procedure while applying the revised procedure to those records"
 targets:
   - "[Conference session skeleton](utils/templates/capture/session.md)"
-  - "[Cognitive Computational Neuroscience 2026](conferences/2026-08-cognitive-computational-neuroscience/_index.md)"
-  - "[Computational Consciousness Science](conferences/2026-08-computational-consciousness-science/_index.md)"
-  - "[Modeling and Understanding Human Brain Computation at Scale](conferences/2026-08-modeling-human-brain-computation/_index.md)"
+  - "[Cognitive Computational Neuroscience 2026](conferences/2026-08_ccn/_index.md)"
+  - "[Computational Consciousness Science](conferences/2026-08_ccs/_index.md)"
+  - "[Modeling and Understanding Human Brain Computation at Scale](conferences/2026-08_brain-computation/_index.md)"
 ---
 # Audit of the conference procedure - OP version
 
@@ -33,9 +33,9 @@ Targets:
 
 | Practice | Where | Form |
 | --- | --- | --- |
-| Screening the programme against the open questions of named projects | [Session A screening](../../../../conferences/2026-08-cognitive-computational-neuroscience/posters-a/_index.md) | Stated 0–3 grading rule, one "Bearing" sentence per poster, 43 of 99 posters kept |
-| One table per block of talks | [Theory and methods talks](../../../../conferences/2026-08-cognitive-computational-neuroscience/talks_theory-methods.md) | Title, authors, content and bearing |
-| Triage of people met against a stated criterion | [Mind Matching triage](../../../../conferences/2026-08-cognitive-computational-neuroscience/networking_mind-matching.md) | Relevance plus a Decision column, then profiles in `contacts/` |
+| Screening the programme against the open questions of named projects | [Session A screening](../../../../conferences/2026-08_ccn/posters-a/_index.md) | Stated 0–3 grading rule, one "Bearing" sentence per poster, 43 of 99 posters kept |
+| One table per block of talks | [Theory and methods talks](../../../../conferences/2026-08_ccn/talks_theory-methods.md) | Title, authors, content and bearing |
+| Triage of people met against a stated criterion | [Mind Matching triage](../../../../conferences/2026-08_ccn/networking_mind-matching.md) | Relevance plus a Decision column, then profiles in `contacts/` |
 | Follow-up actions recorded as tasks | `TODO.md` files | Inline tasks with dates, following the task-tracking rule, instead of the method's lead notes |
 
 **5. Unprocessed material remains.**

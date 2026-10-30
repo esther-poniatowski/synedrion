@@ -17,7 +17,7 @@ The programme of an event is screened before the event opens, against the [activ
 2. Read the title and the abstract of each item of the programme, and retain each item that serves an active project, whether or not it bears on an open question.
 3. Give each retained item a [bearing level](../../../specs/vocabulary/keys.yml), and one sentence naming the project concerned, with its question for a `direct` item.
 4. Open the record of each retained session from the [session skeleton](../../../utils/templates/capture/session.md), with its `Projects` section filled from step 3.
-5. File the retained posters of each poster session in one screening note, held in the folder of that session, as in the [screening of poster session A](../../../conferences/2026-08-cognitive-computational-neuroscience/posters-a/poster_session-a-screening.md). Prepare one question for each retained poster.
+5. File the retained posters of each poster session in one screening note, held in the folder of that session, as in the [screening of poster session A](../../../conferences/2026-08_ccn/posters-a/poster_session-a-screening.md). Prepare one question for each retained poster.
 6. Rank the retained items by bearing level. When two retained items overlap, attend the item of higher level.
 7. List the presenters of the `direct` items as the researchers to approach, each with one offer and one request prepared.
 
