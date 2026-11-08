@@ -95,7 +95,7 @@ Each step revises one note of the method and applies it to the CCN records in th
 - **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](../../networking/poster-visitor-follow-up.md).
 - **Step 1 — Split and prune the method.**
   - Move the content that survives from `academic-conference-note-taking.md` into the new notes, and delete the parts that other files own.
-  - Update the note-taking index, lift the `deprecated` status, and resolve the ==FIX== marker in the [conferences index](../../../../conferences/_index.md).
+  - Update the note-taking index, lift the `superseded` status, and resolve the ==FIX== marker in the [conferences index](../../../../conferences/_index.md).
 - **Step 2 — Template and metadata.**
   - Merge "One-line triage" and "Before leaving" into one closing block, as your CCN task list already suggests.
   - Add a key naming the projects a session bears on, if you approve it.

@@ -88,4 +88,4 @@ The proposed work remains subject to seven constraints:
 - The researcher should consult recorded media only for a named consumer.
 - The researcher must approve each photograph before it is removed.
 
-The procedure should move from `deprecated` to `wip` while the retrospective pass tests the procedure. After the pass closes every August record, the procedure can become `draft`. The procedure can become `stable` only after a live test at another event.
+The procedure should move from `superseded` to `wip` while the retrospective pass tests the procedure. After the pass closes every August record, the procedure can become `draft`. The procedure can become `stable` only after a live test at another event.
