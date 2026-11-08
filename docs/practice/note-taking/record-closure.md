@@ -19,7 +19,7 @@ After an event, each capture record ends as `Integrated` or as `Dropped`. A reco
 4. Complete `Works presented`, and replace the preprint of each work by its publication when the work is published.
 5. Select the material of the record by output kind, and incorporate each item into its destination, with the work owed at the bearing level of the record.
 6. For a `direct` record, check each claim against its publication or its recording before the claim enters a durable note.
-7. Fill the `Outcome` block, and set `outputs`. An `Integrated` record moves to `stable`, and a `Dropped` record moves to `archived`.
+7. Fill the `Outcome` block, and set `outputs`. An `Integrated` record moves to `stable`, and a `Dropped` record moves to `retired`.
 8. Delete the raw capture once each selected item has reached its owner.
 
 ## Closure rule

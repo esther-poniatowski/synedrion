@@ -9,7 +9,7 @@ purpose: "settles the records, the photographs and the task lists of an event, s
 
 # Conference closure
 
-An event is closed once each of its records is `stable` or `archived`. Its photographs, its index and its task lists are settled in the same pass.
+An event is closed once each of its records is `stable` or `retired`. Its photographs, its index and its task lists are settled in the same pass.
 
 ## Sequence
 
