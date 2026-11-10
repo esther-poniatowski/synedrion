@@ -6,9 +6,8 @@ aliases: ["Note-taking"]
 tags: []
 purpose: "converts a scientific event into material that re-enters the research programme"
 index_type: module
-sequence: [programme-screening.md, live-capture.md, record-closure.md, conference-closure.md]
 groups:
-  - {"id": "procedures", "heading": "Procedures", "mode": "sequence", "where": {"role": ["procedure"]}, "show": ["purpose"]}
+  - {"id": "procedures", "heading": "Procedures", "mode": "sequence", "where": {"role": ["procedure"]}, "show": ["purpose"], sequence: ['[programme-screening.md](docs/practice/note-taking/programme-screening.md)', '[live-capture.md](docs/practice/note-taking/live-capture.md)', '[record-closure.md](docs/practice/note-taking/record-closure.md)', '[conference-closure.md](docs/practice/note-taking/conference-closure.md)']}
   - {"id": "audits", "heading": "Audits", "where": {"role": ["index"]}, "show": ["purpose"]}
 ---
 
