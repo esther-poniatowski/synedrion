@@ -13,14 +13,14 @@ During an event, each record receives free capture, and the record is interprete
 
 ## Sequence
 
-1. At the start of a session, open its record: the record prepared at [programme screening](programme-screening.md), or a new record made from the [session skeleton](../../../utils/templates/capture/session.md).
+1. At the start of a session, open its record: the record prepared at [programme screening](programme-screening.md), or a new record made from the [session skeleton](../../../templates/capture/session.md).
 2. Capture freely in the `Live capture` section, with priority to the material absent from every published source.
 3. List in `Works presented` the works of the presenter on which the talk rests, each with the address of its preprint or of its publication.
 4. At the end of the session, note an [output kind](../../../specs/vocabulary/keys.yml) when the kind is already evident. The `Projects` section and the `Outcome` block are filled at closure.
 5. Record each urgent act on the same day, as a task in the task list of the event.
 6. Leave the record in the status `inbox`. A session prepared and not followed receives `attended: false`.
 
-At a poster, the record is made from the [poster skeleton](../../../utils/templates/capture/poster.md). The question prepared at screening is asked first. The photographs taken at the board are processed under the [procedure for visited posters](../networking/poster-post-visit-processing.md).
+At a poster, the record is made from the [poster skeleton](../../../templates/capture/poster.md). The question prepared at screening is asked first. The photographs taken at the board are processed under the [procedure for visited posters](../networking/poster-post-visit-processing.md).
 
 > [!TIP] Urgency rule
 > An act is urgent when a delay would lose access to a person, a resource or an opportunity.

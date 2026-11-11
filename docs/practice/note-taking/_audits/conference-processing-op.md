@@ -8,7 +8,7 @@ tags: []
 date: "2026-10-14"
 purpose: "diagnoses why the August conference records stayed unprocessed, and plans how to revise the procedure while applying the revised procedure to those records"
 targets:
-  - "[Conference session skeleton](utils/templates/capture/session.md)"
+  - "[Conference session skeleton](templates/capture/session.md)"
   - "[Cognitive Computational Neuroscience 2026](conferences/2026-08_ccn/_index.md)"
   - "[Computational Consciousness Science](conferences/2026-08_ccs/_index.md)"
   - "[Modeling and Understanding Human Brain Computation at Scale](conferences/2026-08_brain-computation/_index.md)"
