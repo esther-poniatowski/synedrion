@@ -1,7 +1,7 @@
 # Part of the type gathering the material of one event.
 
 $schema: https://json-schema.org/draft/2020-12/schema
-$id: index-types/part-event.schema.yaml
+$id: https://github.com/esther-poniatowski/geonexus/schemas/index-types/part-event.schema.yaml
 schema_version: 1
 title: Event part of an index
 type: object
