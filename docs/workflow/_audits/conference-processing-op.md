@@ -1,17 +1,16 @@
 ---
 role: audit
 status: draft
-index: "[Conference procedure audits](docs/practice/note-taking/_audits/_index.md)"
 aliases:
   - Audit of the conference procedure - OP version
 tags: []
 date: "2026-10-14"
 purpose: "diagnoses why the August conference records stayed unprocessed, and plans how to revise the procedure while applying the revised procedure to those records"
 targets:
-  - "[Conference session skeleton](templates/capture/session.md)"
-  - "[Cognitive Computational Neuroscience 2026](conferences/2026-08_ccn/_index.md)"
-  - "[Computational Consciousness Science](conferences/2026-08_ccs/_index.md)"
-  - "[Modeling and Understanding Human Brain Computation at Scale](conferences/2026-08_brain-computation/_index.md)"
+  - "[Conference session skeleton](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/templates/capture/session.md)"
+  - "[Cognitive Computational Neuroscience 2026](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/_index.md)"
+  - "[Computational Consciousness Science](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccs/_index.md)"
+  - "[Modeling and Understanding Human Brain Computation at Scale](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_brain-computation/_index.md)"
 ---
 # Audit of the conference procedure - OP version
 
@@ -33,9 +32,9 @@ Targets:
 
 | Practice | Where | Form |
 | --- | --- | --- |
-| Screening the programme against the open questions of named projects | [Session A screening](../../../../conferences/2026-08_ccn/posters-a/_index.md) | Stated 0–3 grading rule, one "Bearing" sentence per poster, 43 of 99 posters kept |
-| One table per block of talks | [Theory and methods talks](../../../../conferences/2026-08_ccn/talks_theory-methods.md) | Title, authors, content and bearing |
-| Triage of people met against a stated criterion | [Mind Matching triage](../../../../conferences/2026-08_ccn/networking_mind-matching.md) | Relevance plus a Decision column, then profiles in `contacts/` |
+| Screening the programme against the open questions of named projects | [Session A screening](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/posters-a/_index.md) | Stated 0–3 grading rule, one "Bearing" sentence per poster, 43 of 99 posters kept |
+| One table per block of talks | [Theory and methods talks](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/talks_theory-methods.md) | Title, authors, content and bearing |
+| Triage of people met against a stated criterion | [Mind Matching triage](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/networking_mind-matching.md) | Relevance plus a Decision column, then profiles in `contacts/` |
 | Follow-up actions recorded as tasks | `TODO.md` files | Inline tasks with dates, following the task-tracking rule, instead of the method's lead notes |
 
 **5. Unprocessed material remains.**
@@ -44,10 +43,10 @@ Targets:
 - 7 sessions were unattended or never processed. None carries the `attended: false` key that the vocabulary provides for this case.
 
 **6. Some files conflict with existing rules.**
-- The CCN task "Remove date from the file names" contradicts the [naming rule](../../../rules/naming-patterns.md). That rule keeps the date prefix for event records and uses the Tsao file as its example.
+- The CCN task "Remove date from the file names" contradicts the [naming rule](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/naming-patterns.md). That rule keeps the date prefix for event records and uses the Tsao file as its example.
 - Both satellite indexes contain the notes taken during the opening remarks, although indexes should stay lightweight. The Human Brain Computation index also has an empty QUESTION callout.
 - The method repeats content that other files already own:
-  - networking is covered by the [networking procedures](../../networking/_index.md);
+  - networking is covered by the [networking procedures](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/practice/networking/_index.md);
   - the contact template is set by the contact-profiles rule;
   - leads are handled by the task-tracking rule;
   - folder layout is set by the organization rule.
@@ -92,10 +91,10 @@ Networking stays in its own module, and the note-taking method only links to it.
 
 Each step revises one note of the method and applies it to the CCN records in the same pass. Every batch starts with a pilot on one or two records, so a flaw in the note is fixed before it reaches every file.
 
-- **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](../../networking/poster-visitor-follow-up.md).
+- **Step 0 — Royaumont field card (today, optional).** Draft `live-capture.md` first, in a minimal form, for use at the workshop. Visitors to your posters are handled by the existing [follow-up procedure](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/practice/networking/poster-visitor-follow-up.md).
 - **Step 1 — Split and prune the method.**
   - Move the content that survives from `academic-conference-note-taking.md` into the new notes, and delete the parts that other files own.
-  - Update the note-taking index, lift the `superseded` status, and resolve the ==FIX== marker in the [conferences index](../../../../conferences/_index.md).
+  - Update the note-taking index, lift the `superseded` status, and resolve the ==FIX== marker in the [conferences index](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/_index.md).
 - **Step 2 — Template and metadata.**
   - Merge "One-line triage" and "Before leaving" into one closing block, as your CCN task list already suggests.
   - Add a key naming the projects a session bears on, if you approve it.
@@ -116,7 +115,7 @@ Each step revises one note of the method and applies it to the CCN records in th
   - Move the opening-remarks notes out of the indexes into session records, and fill or remove the empty QUESTION callout.
   - Consolidate the task lists and add links back from the project notes.
   - Settle the YouTube backlog.
-- **Step 7 — Validation.** After each step, run the [commit checkers](../../../rules/validation.md) and make one commit on `main`.
+- **Step 7 — Validation.** After each step, run the [commit checkers](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/validation.md) and make one commit on `main`.
 
 When writing the method notes, load the prose skills that this repository requires (`audit-protocol`, `prose-writing-style`, `reasoning-and-exposition`, `markdown-syntax`).
 
@@ -130,5 +129,5 @@ When writing the method notes, load the prose skills that this repository requir
    *Answer*: Drop the date, which is not relevant. The important aspects of a note is their topic and presenter. The date can be recovered from a metadata field.
 4. **The 7 unattended sessions:** should they be processed from the YouTube recordings, or closed as `attended: false`? 
    *Answer*: Settle this question per session, depending on the estimated relevance. Attended sessions can also benefit from processing their respective recordings.
-5. **Project field:** should the project a session bears on be a new metadata key (this changes the [key vocabulary](../../../../specs/vocabulary/keys.yml)) or a section in the note body? 
+5. **Project field:** should the project a session bears on be a new metadata key (this changes the [key vocabulary](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/specs/vocabulary/keys.yml)) or a section in the note body?
    *Answer*: A section that lists the projects, each with a brief specification of why this session might be relevant.

@@ -1,7 +1,6 @@
 ---
 role: procedure
 status: wip
-index: "[Note-taking](docs/practice/note-taking/_index.md)"
 aliases: ["Conference closure"]
 tags: []
 purpose: "settles the records, the photographs and the task lists of an event, so that the event can be declared closed"
@@ -14,10 +13,10 @@ An event is closed once each of its records is `stable` or `retired`. Its photog
 ## Sequence
 
 1. Close every record of the event under the [record closure](record-closure.md).
-2. Process the photographs of each poster session under the [procedure for visited posters](../networking/poster-post-visit-processing.md), and delete each image that passes its discard test, once the researcher approves the deletion.
+2. Process the photographs of each poster session under the [procedure for visited posters](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/practice/networking/poster-post-visit-processing.md), and delete each image that passes its discard test, once the researcher approves the deletion.
 3. Give the folder of each poster session its screening note, or one sentence stating that no material was filed.
 4. Check that the event index registers every record, and holds no raw capture.
-5. Declare the researchers met in the `contacts` key of the event index, each with a [contact profile](../../rules/contact-profiles.md).
+5. Declare the researchers met in the `contacts` key of the event index, each with a [contact profile](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/contact-profiles.md).
 6. Move each pending act into the task list fixed by the [constraints on the outputs](record-closure.md), and close the tasks made obsolete by the closure.
 7. Move the event index to `stable`.
 

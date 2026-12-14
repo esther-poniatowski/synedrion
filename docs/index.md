@@ -1,6 +1,13 @@
 # Synedrion
 
-Use this guide to set up Synedrion and run the commands available in its initial scaffold.
+Read the conference workflow to prepare for an event, take notes, and integrate the material into research projects. The user guide covers the initial command-line scaffold.
+
+```{toctree}
+:maxdepth: 2
+:caption: Conference workflow
+
+workflow/_index
+```
 
 ```{toctree}
 :maxdepth: 2

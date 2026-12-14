@@ -1,7 +1,6 @@
 ---
 role: procedure
 status: wip
-index: "[Note-taking](docs/practice/note-taking/_index.md)"
 aliases: ["Record closure"]
 tags: []
 purpose: "ends each capture record of an event in one outcome, once the event is over"
@@ -13,7 +12,7 @@ After an event, each capture record ends as `Integrated` or as `Dropped`. A reco
 
 ## Sequence
 
-1. Order the records by [bearing level](../../../specs/vocabulary/keys.yml): `direct` first, then `indirect`, then the records without a level. Within one level, close first the records already cited by other notes.
+1. Order the records by [bearing level](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/specs/vocabulary/keys.yml): `direct` first, then `indirect`, then the records without a level. Within one level, close first the records already cited by other notes.
 2. Link each record to the notes that already cite it, before deriving any new output.
 3. Fill the `Projects` section, naming each consuming project with its reason, and confirm or revise `bearing`.
 4. Complete `Works presented`, and replace the preprint of each work by its publication when the work is published.
@@ -47,7 +46,7 @@ Each kind of selected material has its own destination and completion test. Each
 | `method` | A method, a model, a dataset or an implementation can serve current work. | The project note that can use the method. | The reusable element is incorporated. A method still to evaluate receives one bounded task. |
 | `question` | A limitation or an open question changes a research agenda. | The project note owning the agenda. | The question or the limitation is incorporated at the point of the agenda that it changes. |
 | `reference` | A publication or a resource warrants later reading. | The literature task list, or an existing literature record. | One reading task or one existing record names the resource and its intended use. |
-| `contact` | A person or an interaction warrants follow-up. | The [contact profile](../../rules/contact-profiles.md), or the task list of the event. | The profile or the task states the reason for contact, and the next action, if any. |
+| `contact` | A person or an interaction warrants follow-up. | The [contact profile](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/contact-profiles.md), or the task list of the event. | The profile or the task states the reason for contact, and the next action, if any. |
 
 ## Bearing levels
 

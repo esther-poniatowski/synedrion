@@ -1,15 +1,14 @@
 ---
 role: audit
 status: draft
-index: "[Conference procedure audits](docs/practice/note-taking/_audits/_index.md)"
 aliases:
   - Synthesis of the conference procedure audits
 tags: []
 date: "2026-10-14"
 purpose: "settles one route for revising the conference procedure and closing the August records, from two audits and the answers of the researcher"
 targets:
-  - "[Closure audit](docs/practice/note-taking/_audits/conference-processing-after-ccn-2026.md)"
-  - "[OP audit](docs/practice/note-taking/_audits/conference-processing-op.md)"
+  - "[Closure audit](docs/workflow/_audits/conference-processing-after-ccn-2026.md)"
+  - "[OP audit](docs/workflow/_audits/conference-processing-op.md)"
 ---
 
 # Synthesis of the conference procedure audits
@@ -27,13 +26,13 @@ One route is settled here for two tasks: revising the conference procedure, and 
 
 When a step revises the procedure, it applies the revised procedure to the records in the same pass. A step is complete when its test holds. After each step, the repository checkers run and one commit records the batch.
 
-- **Ratify the open choices.** The researcher ratifies the [output kinds](#^output-kinds), the [bearing levels](#^bearing-levels) and the [amended naming rule](#^date-prefix). *Test*: the three choices are recorded in the vocabulary and in the naming rule.
-- **Reduce the session skeleton, before the Royaumont sessions.** In the [session skeleton](../../../../templates/capture/session.md), an `Outcome` block and a `Projects` section replace `One-line triage` and `Before leaving`. The block records either `Integrated`, with links to the canonical owners, or `Dropped`, with one reason. *Test*: a note made from the skeleton validates untouched.
+- **Ratify the open choices.** The researcher ratifies the [output kinds](#output-kinds), the [bearing levels](#bearing-levels) and the [amended naming rule](#date-prefix). *Test*: the three choices are recorded in the vocabulary and in the naming rule.
+- **Reduce the session skeleton, before the Royaumont sessions.** In the [session skeleton](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/templates/capture/session.md), an `Outcome` block and a `Projects` section replace `One-line triage` and `Before leaving`. The block records either `Integrated`, with links to the canonical owners, or `Dropped`, with one reason. *Test*: a note made from the skeleton validates untouched.
 - **Split the procedure.** One note per phase replaces the deprecated procedure. The fixed success counts are dropped, and so is the content owned by other modules. The procedure moves to `wip`, and the `==FIX==` marker of the conferences index is resolved. *Test*: every surviving rule has one owner.
 - **Change the vocabulary and the file names.** The `outputs` and `bearing` keys replace `relevance` in the vocabulary and in the capture skeletons. The three unattended sessions receive `attended: false`, and every session receives its required `presenter` value from the programme. Multi-speaker sessions use a list. Once the naming rule is amended, a collision scan identifies the session records that can lose their date prefix. Eligible session records are renamed with `git mv`, and their inbound links are updated in the same commit. *Test*: no renamed path retains an inbound reference, no new broken link appears, and every session passes the frontmatter checker.
 - **Pilot the closure rule** on the four contrasting records specified by the closure audit. *Test*: each record reaches `Integrated` or `Dropped`, or receives one bounded recovery task before that decision.
 - **Reconcile the existing outputs.** The eight records rated 3 come first, followed by the records cited by the 23 downstream files. Existing outputs are registered before new outputs are derived. *Test*: each claim and each contact outcome has one canonical owner.
-- **Close the remaining records**, in decreasing order of their former rating, with unrated records last. Selected material is incorporated into its canonical owner; all other raw capture is deleted, as the [resolution on raw capture](#^raw-capture) requires. *Test*: every record is `stable` or `archived`, and the procedure moves to `draft`.
+- **Close the remaining records**, in decreasing order of their former rating, with unrated records last. Selected material is incorporated into its canonical owner; all other raw capture is deleted, as the [resolution on raw capture](#raw-capture) requires. *Test*: every record is `stable` or `archived`, and the procedure moves to `draft`.
 - **Classify the absent capture.** The seven records without capture are split into unattended events, missed notes and recoverable recordings, and each recording is consulted only for a named consumer. *Test*: each record is archived or assigned one bounded recovery task.
 - **Process the posters.** A screening record is built for session E, and the 42 photographs of sessions A and E are mapped to rows. Then, sessions B, C, D and F are settled. *Test*: each photograph maps to an output or to a proposed discard, and the researcher approves each photograph before it is deleted.
 - **Repair the event indexes.** Each index registers every record of its event. The opening remarks leave the two satellite indexes for records of their own, and the empty `QUESTION` callout is filled or removed. *Test*: every record is reachable by a static link, and no index holds raw capture.
@@ -67,8 +66,8 @@ Each audit also proposes refinements absent from the other, and the answers of t
 | No fixed success counts | Closure audit | The procedure sets no target number of promoted claims or replies. |
 | Conditional synthesis | Closure audit | A synthesis across events is written only when the comparison yields a result absent from each record. |
 | Staged status of the procedure | Closure audit | The procedure moves from `wip` to `draft` once the August records close, and to `stable` after a live test. |
-| Programme screened in advance | OP audit | Before an event, each programme item receives a bearing level, as in the [session A screening](../../../../conferences/2026-08_ccn/posters-a/_index.md). The screening names the consumers before any capture. |
-| One note per phase | OP audit | Four notes, one per phase of an event, replace the deprecated procedure. The OP audit proposed a fifth note for poster photographs, but the [procedure for visited posters](../../networking/poster-post-visit-processing.md) already owns that step. |
+| Programme screened in advance | OP audit | Before an event, each programme item receives a bearing level, as in the [session A screening](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/posters-a/_index.md). The screening names the consumers before any capture. |
+| One note per phase | OP audit | Four notes, one per phase of an event, replace the deprecated procedure. The OP audit proposed a fifth note for poster photographs, but the [procedure for visited posters](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/practice/networking/poster-post-visit-processing.md) already owns that step. |
 | Content owned by another module | OP audit | Content already owned by another module, such as networking or contact profiles, stays in that module, and the procedure links to the module. |
 | Practices codified | OP audit | The table per block of talks and the triage table with a decision column become forms of the procedure. |
 | Royaumont as the first live event | OP audit | The workshop runs from 14 to 16 October 2026, so the reduced skeleton must exist before its first session. |
@@ -92,14 +91,17 @@ Seven divergences remain, either between the two audits or between an audit and 
 ### Fate of raw capture
 
 - **Positions.** The closure audit preserves raw capture, and admits a `Retain as source` outcome for capture holding unique facts. The researcher deletes the original notes once the new notes exist.
-- **Resolution.** `Retain as source` is removed. Each selected item is incorporated into an existing canonical owner or into the cleaned session record; every unselected item is dropped. The session record retains only the material that it owns, together with links to the canonical owners. The record does not preserve a second copy of that material. Raw capture is deleted after these destinations have been checked. No file is created merely to preserve raw capture. An `Integrated` record becomes `stable`; a `Dropped` record becomes `archived` and retains only its metadata and the reason for the decision. `Recover externally` holds the record open while one bounded task retrieves the missing material. After recovery, the record ends as `Integrated` or `Dropped`. Version history serves only emergency recovery and is not part of the processing method. ^raw-capture
+
+(raw-capture)=
+- **Resolution.** `Retain as source` is removed. Each selected item is incorporated into an existing canonical owner or into the cleaned session record; every unselected item is dropped. The session record retains only the material that it owns, together with links to the canonical owners. The record does not preserve a second copy of that material. Raw capture is deleted after these destinations have been checked. No file is created merely to preserve raw capture. An `Integrated` record becomes `stable`; a `Dropped` record becomes `archived` and retains only its metadata and the reason for the decision. `Recover externally` holds the record open while one bounded task retrieves the missing material. After recovery, the record ends as `Integrated` or `Dropped`. Version history serves only emergency recovery and is not part of the processing method.
 
 ### Output kinds and bearing
 
 - **Positions.** In the OP audit, a grade from 0 to 3 sets how deeply a record is processed, with one threshold at 2. In the closure audit, the grade only orders the work, and the closure rule chooses the outcome. The researcher replaces the grade with keywords naming the intended use, and separates the depth owed to a former 3 from the depth owed to a former 2.
-- **Resolution.** Two keys replace the grade. The former grade fixed two independent judgments at once, as the [grading rule of poster session A](../../../../conferences/2026-08_ccn/posters-a/_index.md) shows: the kind of material, and how directly that material bears on an open question. The key `outputs` records the first judgment, and the key `bearing` records the second.
+- **Resolution.** Two keys replace the grade. The former grade fixed two independent judgments at once, as the [grading rule of poster session A](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/posters-a/_index.md) shows: the kind of material, and how directly that material bears on an open question. The key `outputs` records the first judgment, and the key `bearing` records the second.
 
-**Output kinds.** Each value names one kind of selected material, with its destination and its completion test. One record may supply several kinds, so the plural key `outputs` holds the union of the kinds over all selected items of the record. Each completion test states the work owed at `direct` bearing: ^output-kinds
+(output-kinds)=
+**Output kinds.** Each value names one kind of selected material, with its destination and its completion test. One record may supply several kinds, so the plural key `outputs` holds the union of the kinds over all selected items of the record. Each completion test states the work owed at `direct` bearing:
 
 | Kind | Selected material | Canonical destination | Completion test |
 | --- | --- | --- | --- |
@@ -109,7 +111,8 @@ Seven divergences remain, either between the two audits or between an audit and 
 | `reference` | A publication or resource warrants later reading. | The literature task list or an existing literature record. | One reading action or one existing record identifies the resource and its intended use. |
 | `contact` | A person or interaction warrants follow-up. | The existing contact profile or contact task list. | The profile or task states the reason for contact and the next action, when one exists. |
 
-**Bearing levels.** The bearing of a record is the strongest of its bearings on the projects listed in its `Projects` section. The level fixes the work owed and the place of the record in the queue: ^bearing-levels
+(bearing-levels)=
+**Bearing levels.** The bearing of a record is the strongest of its bearings on the projects listed in its `Projects` section. The level fixes the work owed and the place of the record in the queue:
 
 | Level | Criterion | Work owed | Former rating |
 | --- | --- | --- | --- |
@@ -121,8 +124,10 @@ Records are closed in the order of their bearing, `direct` first. Within one lev
 
 ### Date prefix
 
-- **Positions.** Both audits keep the date prefix, since the [naming rule](../../../rules/naming-patterns.md) requires it for event records and cites a CCN keynote record as its example. The researcher drops the date, because the topic and the presenter identify a session, and the `day` key holds the date.
-- **Resolution.** The answer of the researcher prevails, and the naming rule is amended before any file is renamed. The exception applies only to session records nested inside a dated edition folder. The edition is carried by the folder name, and the date and time by the `day` key. Each session loses its date prefix when its kind, presenter and topic produce a unique name within that folder. When two generated names collide, the date remains or a distinguishing subject term is added. Event folders and event records outside this scope keep the date patterns required by the rule. Therefore, the presenter values and the collision map must be complete before renaming begins. ^date-prefix
+- **Positions.** Both audits keep the date prefix, since the [naming rule](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/naming-patterns.md) requires it for event records and cites a CCN keynote record as its example. The researcher drops the date, because the topic and the presenter identify a session, and the `day` key holds the date.
+
+(date-prefix)=
+- **Resolution.** The answer of the researcher prevails, and the naming rule is amended before any file is renamed. The exception applies only to session records nested inside a dated edition folder. The edition is carried by the folder name, and the date and time by the `day` key. Each session loses its date prefix when its kind, presenter and topic produce a unique name within that folder. When two generated names collide, the date remains or a distinguishing subject term is added. Event folders and event records outside this scope keep the date patterns required by the rule. Therefore, the presenter values and the collision map must be complete before renaming begins.
 
 ### Live closing line
 

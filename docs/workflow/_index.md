@@ -1,19 +1,15 @@
 ---
 role: index
 status: wip
-index: "[Practice](docs/practice/_index.md)"
-aliases: ["Note-taking"]
+aliases: ["Conference workflow"]
 tags: []
 purpose: "converts a scientific event into material that re-enters the research programme"
-index_type: module
-groups:
-  - {"id": "procedures", "heading": "Procedures", "mode": "sequence", "where": {"role": ["procedure"]}, "show": ["purpose"], sequence: ['[programme-screening.md](docs/practice/note-taking/programme-screening.md)', '[live-capture.md](docs/practice/note-taking/live-capture.md)', '[record-closure.md](docs/practice/note-taking/record-closure.md)', '[conference-closure.md](docs/practice/note-taking/conference-closure.md)']}
-  - {"id": "audits", "heading": "Audits", "where": {"role": ["index"]}, "show": ["purpose"]}
 ---
 
-# Note-taking
+# Conference workflow
 
-<!-- index groups -->
+The four procedures follow an event from programme screening to the integration of selected material into research projects.
+
 ## Procedures
 
 - [Programme screening](programme-screening.md): selects the sessions and the posters of an event that bear on the active projects, before the event opens
@@ -24,4 +20,22 @@ groups:
 ## Audits
 
 - [Conference procedure audits](_audits/_index.md): gathers the audits of proposed changes to the conference procedure, before those changes are adopted
-<!-- /index -->
+
+## Earlier methods
+
+Git retains the earlier procedure and capture model at their historical paths. Run these commands from the Synedrion checkout to read either version.
+
+```sh
+git show 033f149^:docs/practice/note-taking/academic-conference-note-taking.md
+git show bd75517^:docs/practice/note-taking/capture-model.md
+```
+
+```{toctree}
+:hidden:
+
+programme-screening
+live-capture
+record-closure
+conference-closure
+_audits/_index
+```

@@ -1,17 +1,16 @@
 ---
 role: audit
 status: draft
-index: "[Conference procedure audits](docs/practice/note-taking/_audits/_index.md)"
 aliases:
   - Audit of the conference procedure after Cognitive Computational Neuroscience 2026
 tags: []
 date: "2026-10-14"
 purpose: "assesses three routes for closing the CCN 2026 records and governing future conference capture"
 targets:
-  - "[Conference session skeleton](templates/capture/session.md)"
-  - "[Cognitive Computational Neuroscience 2026](conferences/2026-08_ccn/_index.md)"
-  - "[Computational Consciousness Science](conferences/2026-08_ccs/_index.md)"
-  - "[Modeling and Understanding Human Brain Computation at Scale](conferences/2026-08_brain-computation/_index.md)"
+  - "[Conference session skeleton](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/templates/capture/session.md)"
+  - "[Cognitive Computational Neuroscience 2026](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/_index.md)"
+  - "[Computational Consciousness Science](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccs/_index.md)"
+  - "[Modeling and Understanding Human Brain Computation at Scale](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_brain-computation/_index.md)"
 ---
 
 # Audit of the conference procedure after Cognitive Computational Neuroscience 2026
@@ -80,8 +79,8 @@ The determinants admit four outcomes:
 
 The proposed work remains subject to seven constraints:
 
-- Dated event records retain the prefix required by the [date-prefix rule](../../../rules/naming-patterns.md).
-- The existing [status lifecycle](../../../rules/status-lifecycle.md) records processing state, so no additional processed field is introduced.
+- Dated event records retain the prefix required by the [date-prefix rule](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/naming-patterns.md).
+- The existing [status lifecycle](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/status-lifecycle.md) records processing state, so no additional processed field is introduced.
 - Each event index registers every record and contains no raw scientific capture.
 - Each durable result has one canonical owner. A source record links to that owner without restating the result.
 - A claim promoted from live capture is checked against a published source or recording before it enters a durable scientific note.
