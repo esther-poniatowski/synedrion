@@ -1,6 +1,6 @@
 # Synedrion
 
-Read the conference workflow to prepare for an event, take notes, and integrate the material into research projects. The user guide covers the initial command-line scaffold.
+The workflow helps researchers bring what they learn at an event into their projects.
 
 ```{toctree}
 :maxdepth: 2
@@ -8,6 +8,8 @@ Read the conference workflow to prepare for an event, take notes, and integrate 
 
 workflow/_index
 ```
+
+The user guide covers the initial command-line scaffold.
 
 ```{toctree}
 :maxdepth: 2

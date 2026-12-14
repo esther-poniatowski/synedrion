@@ -8,7 +8,7 @@ purpose: "converts a scientific event into material that re-enters the research 
 
 # Conference workflow
 
-The four procedures follow an event from programme screening to the integration of selected material into research projects.
+The procedures start with the published programme and end when each record has an outcome.
 
 ## Procedures
 
@@ -21,9 +21,9 @@ The four procedures follow an event from programme screening to the integration 
 
 - [Conference procedure audits](_audits/_index.md): gathers the audits of proposed changes to the conference procedure, before those changes are adopted
 
-## Earlier methods
+## Procedure history
 
-Git retains the earlier procedure and capture model at their historical paths. Run these commands from the Synedrion checkout to read either version.
+Run these commands from the Synedrion checkout to read the former conference procedure and capture model.
 
 ```sh
 git show 033f149^:docs/practice/note-taking/academic-conference-note-taking.md
