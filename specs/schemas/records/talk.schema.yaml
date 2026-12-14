@@ -12,6 +12,11 @@ properties:
     description: the metadata used by the host to index the session
     type: object
     x-collapsed: true
+    properties:
+      index:
+        description: link to the index that lists the session
+        type: string
+        x-kind: markdown-line
     additionalProperties: true
   id:
     description: the stable identifier of the talk
