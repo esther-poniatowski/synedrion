@@ -1,0 +1,13 @@
+_schema: synedrion:talk@1
+id: neuroai-dialogues-2026-gallego
+edition: neuroai-dialogues-2026
+kind: talk
+status: initialized
+title: 'Lost in representation: Lessons from the motor system'
+presenters:
+  - name: Juan Gallego
+programme: '[Official programme](https://dichio.github.io/NeuroAI-website/program/#session2:~:text=Juan%20Gallego)'
+abstract: ''
+takeaways: []
+uses: []
+capture: ''

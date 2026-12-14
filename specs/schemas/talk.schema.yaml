@@ -1,0 +1,158 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: urn:synedrion:schema:talk:1
+title: Conference talk
+description: a talk at one conference edition
+type: object
+additionalProperties: false
+required: [_schema, id, edition, kind, status, presenters]
+properties:
+  _schema:
+    const: synedrion:talk@1
+  id:
+    description: the stable identifier of the talk
+    $ref: '#/$defs/text'
+  edition:
+    description: the identifier of the conference edition
+    $ref: '#/$defs/text'
+  kind:
+    enum: [talk, keynote]
+  status:
+    description: the stage reached from entry initialization through capture, review, and use
+    oneOf:
+      - const: initialized
+        description: an entry ready for notes, created from the programme or on site
+      - const: captured
+        description: live notes awaiting review
+      - const: processed
+        description: review complete, with retained items recorded if any
+      - const: used
+        description: at least one retained item put to use
+  title:
+    description: the published or reported title, when known
+    $ref: '#/$defs/text'
+  presenters:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required: [name]
+      properties:
+        name:
+          $ref: '#/$defs/text'
+        affiliation:
+          $ref: '#/$defs/text'
+  programme:
+    title: programme link
+    description: a Markdown link to the official programme entry or abstract
+    type: string
+    x-kind: markdown-line
+    pattern: '^\[[^\]\r\n]+\]\(https?://[^\s]+\)$(?![\s\S])'
+  abstract:
+    description: the published abstract, when available
+    type: string
+    x-kind: markdown
+  takeaways:
+    title: retained items
+    description: material worth returning to, with one entry per item
+    type: array
+    x-kind: records
+    x-rules:
+      - check: unique-by
+        key: id
+    items:
+      type: object
+      x-identifier: id
+      additionalProperties: false
+      required: [id, kind, content]
+      properties:
+        id:
+          title: id
+          description: a stable identifier unique within the talk
+          $ref: '#/$defs/item-id'
+        kind:
+          description: the nature of the retained item
+          oneOf:
+            - const: claim
+              description: an assertion or interpretation stated in the talk
+            - const: result
+              description: a finding reported from a proof, analysis, simulation, or measurement
+            - const: method
+              description: a method, model, dataset, or implementation
+            - const: question
+              description: an open question or limitation
+            - const: citation
+              description: a passage worth quoting with attribution
+            - const: reference
+              description: a publication or other resource worth consulting
+            - const: contact
+              description: a person or an interaction worth remembering
+        content:
+          description: a precise account of the item for later retrieval and interpretation
+          $ref: '#/$defs/text'
+          x-kind: markdown
+  uses:
+    title: intended uses
+    description: one entry per intended use, with links to the retained items it draws on
+    type: array
+    x-kind: records
+    items:
+      type: object
+      additionalProperties: false
+      required: [action, items, details]
+      properties:
+        action:
+          oneOf:
+            - const: apply
+              description: application of the retained material in an activity
+            - const: investigate
+              description: checking a claim, evaluating a candidate, or pursuing a question
+            - const: support
+              description: evidence or an example for a specific point
+            - const: follow up
+              description: an exchange to start or continue
+        items:
+          title: retained item ids
+          description: the identifiers of the retained items from this talk that contribute to the use
+          type: array
+          x-units: [takeaways]
+          minItems: 1
+          uniqueItems: true
+          items:
+            $ref: '#/$defs/item-id'
+        details:
+          description: the intended use of the items and the reason for it
+          $ref: '#/$defs/text'
+          x-kind: markdown
+  capture:
+    title: live capture
+    description: observations, works discussed, and questions from the talk
+    type: string
+    x-kind: markdown
+allOf:
+  - if:
+      required: [status]
+      properties:
+        status: {const: captured}
+    then:
+      required: [capture]
+      properties:
+        capture:
+          $ref: '#/$defs/text'
+  - if:
+      required: [status]
+      properties:
+        status: {const: used}
+    then:
+      required: [takeaways]
+      properties:
+        takeaways:
+          type: array
+          minItems: 1
+$defs:
+  text:
+    type: string
+    pattern: '\S'
+  item-id:
+    title: item id
+    $ref: 'https://github.com/esther-poniatowski/anagraphe/schemas/addressing.v1.schema.yml#/$defs/unit-id'

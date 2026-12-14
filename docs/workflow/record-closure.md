@@ -3,14 +3,40 @@ role: procedure
 status: wip
 aliases: ["Record closure"]
 tags: []
-purpose: "ends each capture record of an event in one outcome, once the event is over"
+purpose: "helps a researcher select material worth retaining after a scientific event"
 ---
 
 # Record closure
 
-After an event, each capture record ends as `Integrated` or as `Dropped`. A record is `Integrated` once its selected material has reached its owners. A record is `Dropped` when no project consumes its material.
+## YAML talk records
 
-## Sequence
+Review the live capture for items worth finding again. Give each retained item an identifier and a kind, then state its content. A claim records an assertion or interpretation. A result records a finding reported from a proof, analysis, simulation, or measurement. A citation keeps a passage with its attribution, while a reference identifies a resource to consult.
+
+When several items serve the same purpose, give that use one entry. Select an action and list the identifiers of the items it draws on. In the details, specify what to do with the material and why.
+
+- **apply** when you can put the material to work in an activity
+- **investigate** when a claim needs checking, a candidate needs evaluation, or a question warrants further work
+- **support** when the material supplies evidence or an example for a point. Name the point in the details.
+- **follow up** when the material provides a reason to start or continue an exchange
+
+An item can contribute to several uses. Leave it without a use entry when its purpose is still open. Leave unselected material in the live capture.
+
+Set the status to the stage the researcher has reached.
+
+| Status | When to set it |
+| --- | --- |
+| `initialized` | The researcher has prepared the entry from the programme or entered it on site. |
+| `captured` | The record holds live notes that await review. |
+| `processed` | The researcher has reviewed the record and entered any items worth retaining. The review may yield zero items. |
+| `used` | The researcher has put at least one retained item to actual use. |
+
+Keep `processed` when the record lists only intended uses.
+
+## Markdown capture notes
+
+Under the existing Markdown workflow, each capture record ends as `Integrated` or as `Dropped`. A record is `Integrated` once its selected material has reached its owners. A record is `Dropped` when no project consumes its material.
+
+### Sequence
 
 1. Order the records by [bearing level](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/specs/vocabulary/keys.yml): `direct` first, then `indirect`, then the records without a level. Within one level, close first the records already cited by other notes.
 2. Link each record to the notes that already cite it, before deriving any new output.
@@ -21,7 +47,7 @@ After an event, each capture record ends as `Integrated` or as `Dropped`. A reco
 7. Fill the `Outcome` block, and set `outputs`. An `Integrated` record moves to `stable`, and a `Dropped` record moves to `retired`.
 8. Delete the raw capture once each selected item has reached its owner.
 
-## Closure rule
+### Closure rule
 
 | Determinant | Question | Effect |
 | --- | --- | --- |
@@ -36,7 +62,7 @@ When a consumer needs facts missing from the capture, one bounded task recovers 
 | Session not attended | `attended: false` | `Dropped`, unless a consumer justifies a recovery task |
 | Session attended without notes | no mark | one recovery task when a consumer and a recording exist, `Dropped` otherwise |
 
-## Output kinds
+### Output kinds
 
 Each kind of selected material has its own destination and completion test. Each completion test states the work owed at the `direct` level.
 
@@ -48,7 +74,7 @@ Each kind of selected material has its own destination and completion test. Each
 | `reference` | A publication or a resource warrants later reading. | The literature task list, or an existing literature record. | One reading task or one existing record names the resource and its intended use. |
 | `contact` | A person or an interaction warrants follow-up. | The [contact profile](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/contact-profiles.md), or the task list of the event. | The profile or the task states the reason for contact, and the next action, if any. |
 
-## Bearing levels
+### Bearing levels
 
 | Level | Work owed |
 | --- | --- |
@@ -56,7 +82,7 @@ Each kind of selected material has its own destination and completion test. Each
 | `indirect` | Each item receives one pointer from its destination, or one task, with no check against a publication. The check becomes due only when the item turns `direct`. |
 | `none` | The record is `Dropped`, and carries no output kind. |
 
-## Constraints on the outputs
+### Constraints on the outputs
 
 - A durable output cites its record, and the record links to the output without restating the content of the output.
 - A record keeps only its own material, with links to the owners of the remaining material.

@@ -10,7 +10,11 @@ purpose: "limits the work owed during an event to free capture and to urgent act
 
 During an event, each record receives free capture, and the record is interpreted only at the [record closure](record-closure.md). On the day of capture, only urgent acts are owed.
 
-## Sequence
+## YAML talk records
+
+Write observations and questions in the `capture` field. Leave the field empty when there are no notes. At [record closure](record-closure.md), review the capture for items worth retaining.
+
+## Markdown capture notes
 
 1. At the start of a session, open its record: the record prepared at [programme screening](programme-screening.md), or a new record made from the packaged session skeleton (`synedrion:data/skeletons/session.md`).
 2. Capture freely in the `Live capture` section, with priority to the material absent from every published source.

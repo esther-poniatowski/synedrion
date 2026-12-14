@@ -1,0 +1,13 @@
+_schema: synedrion:talk@1
+id: neuroai-dialogues-2026-brette
+edition: neuroai-dialogues-2026
+kind: keynote
+status: initialized
+title: Some issues with neurocomputationalism
+presenters:
+  - name: Romain Brette
+programme: '[Official programme](https://dichio.github.io/NeuroAI-website/program/#session4:~:text=Romain%20Brette)'
+abstract: ''
+takeaways: []
+uses: []
+capture: ''

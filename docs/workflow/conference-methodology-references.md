@@ -1,0 +1,43 @@
+---
+role: reference
+aliases: [Conference methodology references]
+tags: []
+purpose: "traces recommended conference practices to guidance and studies"
+---
+
+# Conference methodology references
+
+University and learned-society guides describe how researchers can prepare for a meeting, capture material, and act on it afterward. Studies measure outcomes such as citations and collaboration under specific conference conditions. This review records both kinds of evidence for researchers assessing a conference workflow.
+
+## Practices recommended by the guides
+
+| Purpose | Practice |
+| --- | --- |
+| Find material for a research question | Choose meetings and sessions with the question in mind. Read selected papers beforehand. Identify the session in the notes and reserve time afterward to extract useful ideas or read the papers mentioned. [University of Reading](https://www.reading.ac.uk/research-innovation-hub/communications-engagement-and-impact/research-communications/making-the-most-of-conferences) · [Royal Geographical Society](https://www.rgs.org/media/ix1bqxfw/guide-for-postgrads.pdf) |
+| Get feedback on your work | Invite feedback on an open question, write down comments soon after presenting, and use recurring questions to locate what needs clarification. An attendee can use public Q&A for questions of general interest and approach the speaker separately for a more specific discussion. [Creighton University Libraries](https://culibraries.creighton.edu/presenting/after) · [American Historical Association](https://www.historians.org/events/annual-meeting/resources-and-guides/first-time-attendee-guide/) |
+| Develop a working relationship | Identify people through the program or an introduction. Give a concrete reason for meeting. Afterward, refer to the conversation and send a promised resource or propose a next exchange. [Leininger et al.](https://doi.org/10.1371/journal.pcbi.1009133) · [Creighton follow-through guide](https://culibraries.creighton.edu/presenting/follow-through) |
+| Bring something back to a group | Divide competing sessions among colleagues when possible. Share findings relevant to the group's work and report what happens when someone tries an applicable idea. Check the meeting policy before recording or sharing slides and unpublished findings. [American Historical Association](https://www.historians.org/events/annual-meeting/resources-and-guides/making-your-case-to-attend-the-annual-meeting/) · [De Costa](https://doi.org/10.1075/z.229.04dec) · [Keystone Symposia](https://www.keystonesymposia.org/about-us/conference-policies) |
+| Find mentors, peers, or opportunities | Use orientations, affinity groups, mentorship programs, or informational interviews when they serve a goal. Trainees can use introductions to learn disciplinary norms and meet peers. Established researchers can introduce trainees and renew collaborations. [American Historical Association](https://www.historians.org/events/annual-meeting/resources-and-guides/first-time-attendee-guide/) · [Leininger et al.](https://doi.org/10.1371/journal.pcbi.1009133) · [De Costa](https://benjamins.com/catalog/z.229.04dec) |
+
+## Outcomes measured in studies
+
+| Outcome | Finding and scope |
+| --- | --- |
+| Coauthorship and citations | Two studies used the cancellation of the same American Political Science Association meeting. One estimated a decline in later coauthorship among scheduled participants, concentrated across institutions. The other estimated a higher chance of citation for papers with a presentation opportunity. Both estimates concern the opportunity that the meeting offered. [Campos et al.](https://doi.org/10.1111/ecoj.12566) · [de Leon and McQuillin](https://research-portal.uea.ac.uk/en/publications/the-role-of-conferences-on-the-pathway-to-academic-impact-evidenc/) |
+| New and continuing collaborations | At a biomedical symposium linked to a seed-grant opportunity, random assignment to the same discussion group increased the chance of a joint application. A study of Gordon Research Conferences found evidence of both new and continuing collaborations and reported that selection into meetings accounted for part of the pattern. [Boudreau et al.](https://doi.org/10.1162/rest_a_00676) · [Chai and Freeman](https://doi.org/10.1002/smj.3062) |
+| Exposure to related work | A preprint analyzed conflicts between talks bookmarked at 25 computer science conferences. The opportunity to see a bookmarked talk was associated with a 1.5 percentage point increase in the chance of citing its paper within two years and a 0.5 point increase for other papers in the same session. The estimates were concentrated among papers close to the attendee's existing research. [Teplitskiy et al.](https://arxiv.org/abs/2209.01175) |
+| Presentation quality and publication | A trial at a virtual finance meeting found that presentation advice improved short-term ratings of talks. At the NBER Summer Institute, published papers with assigned discussants appeared in higher-ranked journals more often, and the observational study detected no citation benefit. [Breitkopf and Keloharju](https://www.sciencedirect.com/science/article/pii/S0272775724001018) · [Rose, Opolot, and Georg](https://www.sciencedirect.com/science/article/pii/S004873332200110X) |
+| Learning and career development | Surveys and interviews report leads on methods, manuscripts, jobs, and funding, as well as differences in how doctoral researchers and postdocs use feedback. A study of a research methods conference observed greater subsequent productivity among attendees, with self-selection and career development among the possible explanations. [Hauss](https://doi.org/10.1093/reseval/rvaa018) · [Katerndahl](https://pubmed.ncbi.nlm.nih.gov/11094739/) |
+| Interaction across meeting formats | A study of virtual and in-person meetings found that formal interaction could support team formation in both formats. At the Scialog meetings in that study, a larger share of previously unacquainted pairs became acquainted in person. An EMBO survey also found that respondents rated virtual meetings more favorably for keeping up with research than for meeting colleagues or holding intensive discussions. [Pruitt et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC11671225/) · [EMBO survey](https://www.embo.org/documents/courses_and_workshops/reports/values_of_scientific_conferences_in_a_virtual_framework_report.pdf#page=39) |
+
+## Assessing follow-through
+
+One inference from the guides is to choose a next action and record what it yields. A method trial can yield a decision about whether the method fits the work. Feedback can lead to a revision or a reasoned decision to retain the original approach. An introduction can lead to a second substantive exchange. The appropriate review point depends on the action. [Creighton University Libraries](https://culibraries.creighton.edu/presenting/after) · [American Historical Association](https://www.historians.org/events/annual-meeting/resources-and-guides/making-your-case-to-attend-the-annual-meeting/)
+
+Evidence from professional education motivates tracking both intended and actual use. A medical conference trial found more self-reported practice changes when clinicians were prompted to make commitments immediately after a lecture than when first prompted seven days later. At a separate physical-literacy meeting, immediate intentions were uncorrelated with reported behavior eight months later, with low participation in the follow-up survey. Applying this distinction to research work is an inference. [Domino et al.](https://pubmed.ncbi.nlm.nih.gov/21854144/) · [Shwed et al.](https://ojs.acadiau.ca/index.php/phenex/article/download/4382/3892)
+
+## Search coverage and limits
+
+A separate agent searched public sources and followed citations across disciplines, including history, geography, applied linguistics, political science, economics, computing, and biomedical research. The agent received a public research brief on how individual researchers can obtain lasting scholarly value from conferences. The brief excluded the prior conversation and project materials. The search was targeted and the practical guidance was weighted toward early-career researchers and English-language venues.
+
+The studies establish effects or associations for particular meetings, interventions, and outcomes. The search found no comparative evidence that establishes a standard note format, an ideal number of contacts, a general follow-up interval, or an effective end-to-end routine. A scoping review of medical conference evaluation found that 21 of 83 studies reported a follow-up duration. [Albrecht et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC11285031/)

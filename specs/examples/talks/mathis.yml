@@ -1,0 +1,13 @@
+_schema: synedrion:talk@1
+id: neuroai-dialogues-2026-mathis
+edition: neuroai-dialogues-2026
+kind: talk
+status: initialized
+title: Contrasting Skill Learning in AI and Neuroscience
+presenters:
+  - name: Alexander Mathis
+programme: '[Official programme](https://dichio.github.io/NeuroAI-website/program/#session1:~:text=Alexander%20Mathis)'
+abstract: ''
+takeaways: []
+uses: []
+capture: ''
