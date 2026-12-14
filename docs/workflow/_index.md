@@ -16,6 +16,7 @@ The procedures start with the published programme and end when each record has a
 - [Live capture](live-capture.md): limits the work owed during an event to free capture and to urgent acts
 - [Record closure](record-closure.md): ends each capture record of an event in one outcome, once the event is over
 - [Conference closure](conference-closure.md): settles the records, the photographs and the task lists of an event, so that the event can be declared closed
+- [Processing visited posters](poster-post-visit-processing.md): turns poster photographs into records and identifies the follow-up each record warrants
 
 ## Audits
 
@@ -37,5 +38,6 @@ programme-screening
 live-capture
 record-closure
 conference-closure
+poster-post-visit-processing
 _audits/_index
 ```

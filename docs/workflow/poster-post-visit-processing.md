@@ -1,7 +1,6 @@
 ---
 role: procedure
 status: draft
-index: "[Networking](docs/practice/networking/_index.md)"
 aliases: ["Processing visited posters", "Visited posters", "Poster processing"]
 tags: []
 purpose: "drafts the message initiated after visiting a relevant poster"
@@ -28,7 +27,7 @@ purpose: "drafts the message initiated after visiting a relevant poster"
 - an image cannot be searched, linked, or cited;
 - the photographs of one session weigh tens of megabytes, and are therefore too heavy to enter the vault.
 
-[The repository admits source and excludes reference image corpora](../../rules/version-control.md), so the images stay in a directory named in the ignore rules.
+[The repository admits source and excludes reference image corpora](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/version-control.md), so the images stay in a directory named in the ignore rules.
 
 **Solution**: Extract an actionable trace from:
 
@@ -82,7 +81,7 @@ Two independent determinants decide the disposition of a trace:
 | Request        | at most one, answerable by a link or a file: preprint, code, poster...                      |
 | Offer          | material the sender holds on the presenter's problem                                        |
 
-Every constraint on the form applies as for the [message owed to a poster visitor](poster-visitor-follow-up.md), with two changes:
+Every constraint on the form applies as for the [message owed to a poster visitor](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/practice/networking/poster-visitor-follow-up.md), with two changes:
 
 - The subject line names the recipient's poster rather than the sender's.
 - The message carries one request at most, for material that is not publicly available and that a link or an attachment discharges. 
@@ -100,6 +99,6 @@ Exceptions:
 ## Filing the outputs
 
 - The trace joins the note for that poster session under `conferences/`.
-- The presenter's profile is filed under `contacts/`, where [each exchange is recorded with the opening put to them and the reply](../../rules/contact-profiles.md).
+- The presenter's profile is filed under `contacts/`, where [each exchange is recorded with the opening put to them and the reply](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/contact-profiles.md).
 - Each work cited on a poster is registered in the reference library once transcribed.
-- The outputs under `exchanges/` follow the [exchange filing rules](../../rules/organization.md#^scientific-exchanges).
+- The outputs under `exchanges/` follow the [exchange filing rules](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/organization.md#scientific-exchanges).
