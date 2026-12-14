@@ -3,7 +3,7 @@ Sphinx configuration for synedrion documentation.
 """
 
 import sys
-from importlib.metadata import version
+from importlib.metadata import version as package_version
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 project = "Synedrion"
 copyright = "2026, Esther Poniatowski"
 author = "Esther Poniatowski"
-release = version("synedrion")
+release = package_version("synedrion")
 
 # -- General configuration ---------------------------------------------------
 
