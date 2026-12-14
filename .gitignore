@@ -26,6 +26,7 @@ build/
 htmlcov/
 
 ## Tool Caches
+.kleisis/
 .pytest_cache/
 .mypy_cache/
 

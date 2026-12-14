@@ -39,11 +39,11 @@ synedrion info
 
 ## Documentation
 
-The talk pilot keeps the programme link, optional abstract, retained items, use plans and outcomes, and live capture in one YAML file. Copy an [example talk record](specs/examples/talks) and validate it against the [talk schema](specs/schemas/talk.schema.yaml) using the Anagraphe addressing schema for item identifiers. The YAML examples cover on-site capture, review without retained items, a planned use, and one completed use alongside a pending use.
+The talk pilot keeps the programme link, optional abstract, retained items, use plans and outcomes, and live capture in one YAML file. Copy an [example talk record](specs/examples/talks) and validate it against the [talk schema](specs/schemas/records/talk.schema.yaml) using the Anagraphe addressing schema for item identifiers. The YAML examples cover on-site capture, review without retained items, a planned use, and one completed use alongside a pending use.
 
 Use the same edition identifier for talks at the same event. Paste the published abstract when available. Write live notes in the capture field. Use the [record-closure procedure](docs/workflow/record-closure.md) to review the capture and record the items worth keeping. Keep cancelled talks in the programme only.
 
-A migrated session can carry the host index metadata in `metadata` and the complete original note in `source_markdown`. Reading that YAML string gives the original Markdown, including frontmatter. Review captured notes before adding retained items or uses.
+A migrated session can carry the host index metadata in `metadata`.
 
 - [Documentation index](docs/index.md)
 - [Development tasks](TODO.md)

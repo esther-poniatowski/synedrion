@@ -8,6 +8,11 @@ required: [_schema, id, edition, kind, status]
 properties:
   _schema:
     const: synedrion:talk@2
+  metadata:
+    description: the metadata used by the host to index the session
+    type: object
+    x-collapsed: true
+    additionalProperties: true
   id:
     description: the stable identifier of the talk
     $ref: '#/$defs/text'
@@ -131,16 +136,6 @@ properties:
           description: the result of the completed use and the resulting work, when available
           $ref: '#/$defs/text'
           x-kind: markdown
-  metadata:
-    description: the metadata used by the host to index the session
-    type: object
-    x-collapsed: true
-    additionalProperties: true
-  source_markdown:
-    title: imported Markdown
-    description: the verbatim original note, including its frontmatter
-    type: string
-    x-kind: markdown
   capture:
     title: live capture
     description: observations, works discussed, and questions from the talk
