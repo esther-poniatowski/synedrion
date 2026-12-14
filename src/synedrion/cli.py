@@ -41,7 +41,7 @@ def _print_version(value: bool) -> None:
 
 @app.callback()
 def main_callback(
-    version: bool = typer.Option(
+    _version: bool = typer.Option(
         False,
         "--version",
         "-v",
