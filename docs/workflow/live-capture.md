@@ -12,7 +12,7 @@ During an event, each record receives free capture, and the record is interprete
 
 ## YAML talk records
 
-Write observations and questions in the `capture` field. Leave the field empty when there are no notes. At [record closure](record-closure.md), review the capture for items worth retaining.
+Open the prepared record or start one with a talk identifier, an edition, a kind, and status `initialized`. Leave the presenters field absent when the speakers are unknown. Write observations and questions in live capture. In Ekphrasis, the retained items and uses open folded. Select live capture in the outline to reach it directly. Set `captured` once the record contains live notes awaiting [review](record-closure.md).
 
 ## Markdown capture notes
 

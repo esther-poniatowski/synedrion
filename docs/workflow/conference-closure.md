@@ -8,7 +8,7 @@ purpose: "settles the records, the photographs and the task lists of an event, s
 
 # Conference closure
 
-An event is closed once each of its records is `stable` or `retired`. Its photographs, its index and its task lists are settled in the same pass.
+An event can close once each YAML talk record is `processed` or `used` and each Markdown capture note is `stable` or `retired`. A reviewed YAML record can have zero retained items. The same pass settles the event’s photographs, index, and task lists.
 
 ## Sequence
 
@@ -17,7 +17,7 @@ An event is closed once each of its records is `stable` or `retired`. Its photog
 3. Give the folder of each poster session its screening note, or one sentence stating that no material was filed.
 4. Check that the event index registers every record, and holds no raw capture.
 5. Declare the researchers met in the `contacts` key of the event index, each with a [contact profile](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/docs/rules/contact-profiles.md).
-6. Move each pending act into the task list fixed by the [constraints on the outputs](record-closure.md), and close the tasks made obsolete by the closure.
+6. Move pending acts into the appropriate task list under the [record-closure procedure](record-closure.md). Retain the intended uses in the YAML talk record and link from any resulting task to its source. Close obsolete tasks.
 7. Move the event index to `stable`.
 
 > [!TIP] Synthesis across events

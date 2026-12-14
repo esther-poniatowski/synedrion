@@ -10,7 +10,7 @@ purpose: "helps a researcher select material worth retaining after a scientific 
 
 ## YAML talk records
 
-Review the live capture for items worth finding again. Give each retained item an identifier and a kind, then state its content. A claim records an assertion or interpretation. A result records a finding reported from a proof, analysis, simulation, or measurement. A citation keeps a passage with its attribution, while a reference identifies a resource to consult.
+Review the live capture for items worth finding again. Give each retained item an identifier and a kind, then state its content. A claim records an assertion or interpretation. A result records a finding reported from a proof, analysis, simulation, or measurement. A citation keeps a passage with its attribution, while a reference identifies a resource to consult. Identify the speaker and the slide, paper, or exchange when they help recover the item. Say explicitly when a statement is an inference from the capture.
 
 When several items serve the same purpose, give that use one entry. Select an action and list the identifiers of the items it draws on. In the details, specify what to do with the material and why.
 
@@ -21,6 +21,10 @@ When several items serve the same purpose, give that use one entry. Select an ac
 
 An item can contribute to several uses. Leave it without a use entry when its purpose is still open. Leave unselected material in the live capture.
 
+When a use is complete, record what it yielded in its outcome. Link the resulting work when available. A method trial that rules out the method has an outcome. Pending uses can remain alongside completed uses.
+
+Before closing the record, check that retained item identifiers are unique and that every use points to items in the same talk. JSON Schema checks record shape and status. Ekphrasis checks the uniqueness rule and Anagraphe checks the local references. Check the identifiers by hand when reviewing outside those tools.
+
 Set the status to the stage the researcher has reached.
 
 | Status | When to set it |
@@ -28,7 +32,7 @@ Set the status to the stage the researcher has reached.
 | `initialized` | The researcher has prepared the entry from the programme or entered it on site. |
 | `captured` | The record holds live notes that await review. |
 | `processed` | The researcher has reviewed the record and entered any items worth retaining. The review may yield zero items. |
-| `used` | The researcher has put at least one retained item to actual use. |
+| `used` | At least one use has a recorded outcome. |
 
 Keep `processed` when the record lists only intended uses.
 

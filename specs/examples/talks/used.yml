@@ -1,0 +1,23 @@
+_schema: synedrion:talk@2
+edition: synthetic-methods-workshop
+kind: talk
+id: synthetic-transfer-completed
+status: used
+title: Testing transfer across subjects
+presenters:
+  - name: Example Presenter
+takeaways:
+  - id: held-out-subjects
+    kind: method
+    content: The comparison held out entire subjects (methods slide).
+  - id: overlap-effect
+    kind: result
+    content: The speaker reported higher accuracy when subjects appeared in both splits (Q&A).
+uses:
+  - action: investigate
+    items: [held-out-subjects, overlap-effect]
+    details: Compare the two splits to test whether shared subjects inflate the score.
+    outcome: The score dropped with unseen subjects, so the evaluation now uses a subject-level split.
+  - action: support
+    items: [held-out-subjects]
+    details: Use the split as a worked example in the methods guide.

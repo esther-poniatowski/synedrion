@@ -1,0 +1,7 @@
+_schema: synedrion:talk@2
+edition: synthetic-methods-workshop
+kind: talk
+id: synthetic-reviewed-demo
+status: processed
+title: Introductory demonstration
+capture: The demonstration repeated the introductory material in the handout.

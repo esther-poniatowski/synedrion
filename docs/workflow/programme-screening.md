@@ -15,7 +15,7 @@ The programme of an event is screened before the event opens, against the [activ
 1. List the open questions of each active project, as stated in the notes of that project.
 2. Read the title and the abstract of each item of the programme, and retain each item that serves an active project, whether or not it bears on an open question.
 3. Give each retained item a [bearing level](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/specs/vocabulary/keys.yml), and one sentence naming the project concerned, with its question for a `direct` item.
-4. Open the record of each retained session from the packaged session skeleton (`synedrion:data/skeletons/session.md`), with its `Projects` section filled from step 3.
+4. For a YAML talk, create an `initialized` entry and give it the edition identifier, a talk identifier and kind, and any known program details. Keep the screening decision from step 3 with the event. For a Markdown session, use the packaged session skeleton (`synedrion:data/skeletons/session.md`) and fill its `Projects` section from step 3.
 5. File the retained posters of each poster session in one screening note, held in the folder of that session, as in the [screening of poster session A](https://github.com/esther-poniatowski/geonexus/blob/6c15eea47695b3ee0ff55162e05a503485c81e4f/conferences/2026-08_ccn/posters-a/poster_session-a-screening.md). Prepare one question for each retained poster.
 6. Rank the retained items by bearing level. When two retained items overlap, attend the item of higher level.
 7. List the presenters of the `direct` items as the researchers to approach, each with one offer and one request prepared.

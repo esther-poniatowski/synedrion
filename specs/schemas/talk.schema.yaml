@@ -1,13 +1,13 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-$id: urn:synedrion:schema:talk:1
-title: Conference talk
-description: a talk at one conference edition
+$id: urn:synedrion:schema:talk:2
+title: Conference session
+description: a session at one conference edition
 type: object
 additionalProperties: false
-required: [_schema, id, edition, kind, status, presenters]
+required: [_schema, id, edition, kind, status]
 properties:
   _schema:
-    const: synedrion:talk@1
+    const: synedrion:talk@2
   id:
     description: the stable identifier of the talk
     $ref: '#/$defs/text'
@@ -15,7 +15,7 @@ properties:
     description: the identifier of the conference edition
     $ref: '#/$defs/text'
   kind:
-    enum: [talk, keynote]
+    enum: [talk, keynote, tutorial, panel, opening, poster]
   status:
     description: the stage reached from entry initialization through capture, review, and use
     oneOf:
@@ -26,11 +26,12 @@ properties:
       - const: processed
         description: review complete, with retained items recorded if any
       - const: used
-        description: at least one retained item put to use
+        description: at least one use with a recorded outcome
   title:
     description: the published or reported title, when known
     $ref: '#/$defs/text'
   presenters:
+    description: the known presenters of the talk
     type: array
     minItems: 1
     items:
@@ -54,6 +55,7 @@ properties:
     x-kind: markdown
   takeaways:
     title: retained items
+    x-collapsed: true
     description: material worth returning to, with one entry per item
     type: array
     x-kind: records
@@ -92,8 +94,9 @@ properties:
           $ref: '#/$defs/text'
           x-kind: markdown
   uses:
-    title: intended uses
-    description: one entry per intended use, with links to the retained items it draws on
+    title: uses
+    x-collapsed: true
+    description: one entry per use, with links to the retained items it draws on
     type: array
     x-kind: records
     items:
@@ -121,9 +124,23 @@ properties:
           items:
             $ref: '#/$defs/item-id'
         details:
-          description: the intended use of the items and the reason for it
+          description: the purpose of the use and how the items contribute
           $ref: '#/$defs/text'
           x-kind: markdown
+        outcome:
+          description: the result of the completed use and the resulting work, when available
+          $ref: '#/$defs/text'
+          x-kind: markdown
+  metadata:
+    description: the metadata used by the host to index the session
+    type: object
+    x-collapsed: true
+    additionalProperties: true
+  source_markdown:
+    title: imported Markdown
+    description: the verbatim original note, including its frontmatter
+    type: string
+    x-kind: markdown
   capture:
     title: live capture
     description: observations, works discussed, and questions from the talk
@@ -140,16 +157,42 @@ allOf:
         capture:
           $ref: '#/$defs/text'
   - if:
-      required: [status]
+      required: [uses]
       properties:
-        status: {const: used}
+        uses:
+          type: array
+          minItems: 1
     then:
       required: [takeaways]
       properties:
         takeaways:
           type: array
           minItems: 1
+  - if:
+      required: [status]
+      properties:
+        status: {const: used}
+    then:
+      required: [uses]
+      properties:
+        uses:
+          type: array
+          contains:
+            $ref: '#/$defs/completed-use'
+    else:
+      properties:
+        uses:
+          type: array
+          not:
+            contains:
+              $ref: '#/$defs/completed-use'
 $defs:
+  completed-use:
+    type: object
+    required: [outcome]
+    properties:
+      outcome:
+        $ref: '#/$defs/text'
   text:
     type: string
     pattern: '\S'
