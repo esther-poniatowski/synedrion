@@ -1,6 +1,7 @@
-# API reference
+<a id="api-reference"></a>
 
-```{eval-rst}
-.. automodule:: synedrion
-   :members:
-```
+# API Reference
+
+* [Top-level](top-level.md)
+  * [synedrion](top-level.md#synedrion)
+  * [Command Line](top-level.md#module-synedrion.cli)

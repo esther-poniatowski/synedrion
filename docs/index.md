@@ -2,35 +2,23 @@
 
 The workflow helps researchers bring what they learn at an event into their projects.
 
-```{toctree}
-:maxdepth: 2
-:caption: Conference workflow
+## Conference workflow
 
-workflow/_index
-```
+- [Conference workflow](workflow/_index.md)
 
 The user guide covers the initial command-line scaffold.
 
-```{toctree}
-:maxdepth: 2
-:caption: User Guide
+## User Guide
 
-guide/installation
-guide/usage
-guide/cli-reference
-guide/configuration
-```
+- [Installation](guide/installation.md)
+- [Usage](guide/usage.md)
+- [CLI Reference](guide/cli-reference.md)
+- [Configuration](guide/configuration.md)
 
-```{toctree}
-:maxdepth: 2
-:caption: API Reference
+## API Reference
 
-api/index
-```
+- [API Reference](api/index.md)
 
-```{toctree}
-:maxdepth: 2
-:caption: Developer Internals
+## Developer Internals
 
-internals/index
-```
+- [Internals](internals/index.md)
