@@ -1,6 +1,6 @@
 _schema: kleisis:configuration@1
 paths:
-  owned_schemas: specs/schemas/records
+  owned_schemas: specs/schemas
   registry: specs/schema-registry.yml
 exports:
   - synedrion:talk@2

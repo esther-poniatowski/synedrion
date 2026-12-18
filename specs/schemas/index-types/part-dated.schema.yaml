@@ -1,0 +1,12 @@
+# Part of the types describing an object located in time, such as an event or an artifact.
+
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://github.com/esther-poniatowski/synedrion/schemas/index-types/part-dated.schema.yaml
+schema_version: 1
+title: Dated part of an index
+type: object
+properties:
+  date:
+    description: The date of the object, by month or by day, in ISO form, with its time where given.
+    type: string
+    pattern: '^\d{4}-\d{2}(-\d{2}(T\d{2}:\d{2}(:\d{2})?)?)?$'

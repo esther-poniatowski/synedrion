@@ -1,0 +1,121 @@
+# Part shared by every type of index, written as JSON Schema (draft 2020-12) in YAML.
+#
+# The decision on index types composes each type from parts with `allOf`. A part declares the keys
+# that it adds to the frontmatter of an index, and the annotation `x-expected-files` lists the
+# control files that it expects in the folder. The keys common to every note are declared by the
+# vocabulary, so this part declares only the key naming the type.
+
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://github.com/esther-poniatowski/synedrion/schemas/index-types/part-base.schema.yaml
+schema_version: 1
+title: Base part of an index
+type: object
+properties:
+  index_type:
+    type: string
+    description: The type of the index, among the types of this folder.
+  groups:
+    description: >-
+      The groups of the index, rendered in its region `<!-- index groups -->` in the order declared,
+      each under its heading and its description.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id]
+      properties:
+        id: {type: string, description: The identifier of the group; `*` collects the members that no group selects.}
+        heading: {type: string, description: The heading of the group; a group without one lists its members directly.}
+        description: {type: string, description: One sentence describing the group.}
+        mode: {enum: [registry, sequence]}
+        sort:
+          description: >-
+            The keys ordering a registry, and the ties of a sequence: `title`, `file`, `date`, or
+            any key of the members, each later key breaking the ties of the former.
+          oneOf:
+            - {type: string}
+            - {type: array, items: {type: string}, minItems: 1}
+        order:
+          description: The order of the values of the first sort key, overriding their declared order.
+          type: array
+          items: {type: [string, number, boolean]}
+        members:
+          description: >-
+            The members of a group that follows no property, as links; a group declares at most one
+            of `members` and `where`.
+          type: array
+          items: {$ref: '#/$defs/link'}
+        sequence:
+          description: >-
+            For a group of mode `sequence`, its members in their order, as links; in a group
+            declaring neither `members` nor `where`, the sequence also defines the members.
+          type: array
+          items: {$ref: '#/$defs/link'}
+        show:
+          description: >-
+            The keys displayed after each entry, in this order. Beside `purpose`, `status`,
+            `blocked_by` and `contribution`, any key of the members is displayed when its value is
+            scalar.
+          type: array
+          items: {type: string}
+        nest:
+          type: string
+          description: >-
+            The key naming the parent of each member, as a dotted path into its data, such as
+            `identity.narrows`. A member is rendered beneath the member of the group that the key
+            names, by file stem, `id` or link.
+        where:
+          description: >-
+            The values of member keys that select a member into this group, when no group lists
+            it. A member is selected when each key holds one of its listed values.
+          type: object
+          additionalProperties:
+            oneOf:
+              - {type: [string, number, boolean]}
+              - {type: array, items: {type: [string, number, boolean]}}
+  context_relations:
+    description: >-
+      The relations between two members that hold within this collection alone, such as the
+      criterion separating two notes that a reader could confuse.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [source, relation, target]
+      properties:
+        source: {$ref: '#/$defs/link'}
+        relation: {type: string, description: A relation declared under `context_relations` in the vocabulary.}
+        target: {$ref: '#/$defs/link'}
+        for: {type: string, description: The criterion of the relation, in one clause.}
+  external:
+    description: >-
+      The files outside the folder on which the collection depends, each with its use in one clause.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [target, for]
+      properties:
+        target: {$ref: '#/$defs/link'}
+        for: {type: string, description: The use of the target, in one clause.}
+  files:
+    description: >-
+      The files of the folder that are not notes, such as a programme in PDF, each listed in its
+      group with the title and the purpose that a frontmatter would otherwise carry.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [file, title]
+      properties:
+        file: {type: string, description: The path of the file, relative to the folder of the index.}
+        title: {type: string}
+        purpose: {type: string}
+        group: {type: string, description: The group listing the file; `*` by default.}
+x-expected-files:
+  - {name: _todo.yml}
+  - {name: _todo.md}
+$defs:
+  link:
+    type: string
+    pattern: '^\[[^\]\n]*\]\([^)\s]+\)$'
