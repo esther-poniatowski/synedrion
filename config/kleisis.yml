@@ -3,7 +3,7 @@ paths:
   owned_schemas: specs/schemas
   registry: specs/schema-registry.yml
 exports:
-  - synedrion:talk@2
+  - synedrion:talk@3
 dependencies:
   - id: anagraphe
     source:

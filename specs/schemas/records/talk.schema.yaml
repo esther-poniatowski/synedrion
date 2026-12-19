@@ -1,5 +1,5 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-$id: urn:synedrion:schema:talk:2
+$id: urn:synedrion:schema:talk:3
 title: Conference session
 description: a session at one conference edition
 type: object
@@ -7,7 +7,7 @@ additionalProperties: false
 required: [_schema, id, edition, kind, status]
 properties:
   _schema:
-    const: synedrion:talk@2
+    const: synedrion:talk@3
   metadata:
     description: the metadata used by the host to index the session
     type: object
@@ -26,6 +26,14 @@ properties:
     $ref: '#/$defs/text'
   kind:
     enum: [talk, keynote, tutorial, panel, opening, poster]
+  date:
+    description: the local day of the talk
+    type: string
+    format: date
+  start:
+    description: the local start time in hours and minutes
+    type: string
+    pattern: '^(?:[01][0-9]|2[0-3]):[0-5][0-9]$'
   status:
     description: the stage reached from entry initialization through capture, review, and use
     oneOf:
@@ -63,6 +71,23 @@ properties:
     description: the published abstract, when available
     type: string
     x-kind: markdown
+  recording:
+    description: a Markdown link to the published recording, when available
+    type: string
+    x-kind: markdown-line
+    pattern: '^\[[^\]\r\n]+\]\(https?://[^\s]+\)$(?![\s\S])'
+  attended:
+    description: whether the researcher attended the talk; an absent value means attended
+    type: boolean
+  bearing:
+    description: the strongest bearing of the talk on the open questions of the active projects
+    oneOf:
+      - const: direct
+        description: answers, constrains or refutes an open question of an active project
+      - const: indirect
+        description: serves a project without bearing on any of its open questions
+      - const: none
+        description: serves no active project
   takeaways:
     title: retained items
     x-collapsed: true
@@ -146,6 +171,8 @@ properties:
     description: observations, works discussed, and questions from the talk
     type: string
     x-kind: markdown
+dependentRequired:
+  start: [date]
 allOf:
   - if:
       required: [status]

@@ -25,6 +25,8 @@ When a use is complete, record what it yielded in its outcome. Link the resultin
 
 Before closing the record, check that retained item identifiers are unique and that every use points to items in the same talk. JSON Schema checks record shape and status. Ekphrasis checks the uniqueness rule and Anagraphe checks the local references. Check the identifiers by hand when reviewing outside those tools.
 
+Confirm or revise the bearing of the talk, which is the strongest level among the projects that it serves. Enter `attended: false` for a talk planned but not followed.
+
 Set the status to the stage the researcher has reached.
 
 | Status | When to set it |
